@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="780" height="470" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">SMAP: z 차원별 F1best (그림 7) 와 비교 상대 다섯의 F1best (그림 4)</text>
+<rect x="80" y="50" width="560" height="300" fill="none" stroke="#999"/>
+<line x1="97.0" y1="50" x2="97.0" y2="350" stroke="#eee"/>
+<text x="97.0" y="366" text-anchor="middle">1</text>
+<line x1="113.9" y1="50" x2="113.9" y2="350" stroke="#eee"/>
+<text x="113.9" y="366" text-anchor="middle">2</text>
+<line x1="130.9" y1="50" x2="130.9" y2="350" stroke="#eee"/>
+<text x="130.9" y="366" text-anchor="middle">3</text>
+<line x1="147.9" y1="50" x2="147.9" y2="350" stroke="#eee"/>
+<text x="147.9" y="366" text-anchor="middle">4</text>
+<line x1="164.8" y1="50" x2="164.8" y2="350" stroke="#eee"/>
+<text x="164.8" y="366" text-anchor="middle">5</text>
+<line x1="181.8" y1="50" x2="181.8" y2="350" stroke="#eee"/>
+<text x="181.8" y="366" text-anchor="middle">6</text>
+<line x1="215.8" y1="50" x2="215.8" y2="350" stroke="#eee"/>
+<text x="215.8" y="366" text-anchor="middle">8</text>
+<line x1="249.7" y1="50" x2="249.7" y2="350" stroke="#eee"/>
+<text x="249.7" y="366" text-anchor="middle">10</text>
+<line x1="283.6" y1="50" x2="283.6" y2="350" stroke="#eee"/>
+<text x="283.6" y="366" text-anchor="middle">12</text>
+<line x1="317.6" y1="50" x2="317.6" y2="350" stroke="#eee"/>
+<text x="317.6" y="366" text-anchor="middle">14</text>
+<line x1="351.5" y1="50" x2="351.5" y2="350" stroke="#eee"/>
+<text x="351.5" y="366" text-anchor="middle">16</text>
+<line x1="487.3" y1="50" x2="487.3" y2="350" stroke="#eee"/>
+<text x="487.3" y="366" text-anchor="middle">24</text>
+<line x1="623.0" y1="50" x2="623.0" y2="350" stroke="#eee"/>
+<text x="623.0" y="366" text-anchor="middle">32</text>
+<line x1="80" y1="350.0" x2="640" y2="350.0" stroke="#eee"/>
+<text x="74" y="354.0" text-anchor="end">0.65</text>
+<line x1="80" y1="294.4" x2="640" y2="294.4" stroke="#eee"/>
+<text x="74" y="298.4" text-anchor="end">0.7</text>
+<line x1="80" y1="238.9" x2="640" y2="238.9" stroke="#eee"/>
+<text x="74" y="242.9" text-anchor="end">0.75</text>
+<line x1="80" y1="183.3" x2="640" y2="183.3" stroke="#eee"/>
+<text x="74" y="187.3" text-anchor="end">0.8</text>
+<line x1="80" y1="127.8" x2="640" y2="127.8" stroke="#eee"/>
+<text x="74" y="131.8" text-anchor="end">0.85</text>
+<line x1="80" y1="72.2" x2="640" y2="72.2" stroke="#eee"/>
+<text x="74" y="76.2" text-anchor="end">0.9</text>
+<text x="360.0" y="386" text-anchor="middle">z 차원</text>
+<text transform="translate(36,200.0) rotate(-90)" text-anchor="middle">F1best</text>
+<line x1="80.0" y1="82.8" x2="640.0" y2="82.8" stroke="#c0392b" stroke-dasharray="5 3"/>
+<text x="644.0" y="86.8" font-size="10" fill="#c0392b">LSTM-NDT 0.890</text>
+<line x1="80.0" y1="160.7" x2="640.0" y2="160.7" stroke="#b59a00" stroke-dasharray="5 3"/>
+<text x="644.0" y="164.7" font-size="10" fill="#b59a00">DAGMM 0.820</text>
+<line x1="80.0" y1="169.8" x2="640.0" y2="169.8" stroke="#777777" stroke-dasharray="5 3"/>
+<text x="644.0" y="173.8" font-size="10" fill="#777777">Donut 0.812</text>
+<line x1="80.0" y1="208.0" x2="640.0" y2="208.0" stroke="#3b6ea5" stroke-dasharray="5 3"/>
+<text x="644.0" y="212.0" font-size="10" fill="#3b6ea5">EncDec-AD 0.778</text>
+<line x1="80.0" y1="230.8" x2="640.0" y2="230.8" stroke="#2e8b57" stroke-dasharray="5 3"/>
+<text x="644.0" y="234.8" font-size="10" fill="#2e8b57">LSTM-VAE 0.757</text>
+<polyline points="97.0,310.0 113.9,308.9 130.9,124.4 147.9,142.2 164.8,186.7 181.8,151.1 215.8,157.8 249.7,128.9 283.6,125.6 317.6,145.6 351.5,140.0 487.3,137.8 623.0,145.6" fill="none" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="97.0" cy="310.0" r="4" fill="#8e44ad"/>
+<circle cx="113.9" cy="308.9" r="4" fill="#8e44ad"/>
+<circle cx="130.9" cy="124.4" r="6" fill="#8e44ad"/>
+<circle cx="147.9" cy="142.2" r="4" fill="#8e44ad"/>
+<circle cx="164.8" cy="186.7" r="4" fill="#8e44ad"/>
+<circle cx="181.8" cy="151.1" r="4" fill="#8e44ad"/>
+<circle cx="215.8" cy="157.8" r="4" fill="#8e44ad"/>
+<circle cx="249.7" cy="128.9" r="4" fill="#8e44ad"/>
+<circle cx="283.6" cy="125.6" r="4" fill="#8e44ad"/>
+<circle cx="317.6" cy="145.6" r="4" fill="#8e44ad"/>
+<circle cx="351.5" cy="140.0" r="4" fill="#8e44ad"/>
+<circle cx="487.3" cy="137.8" r="4" fill="#8e44ad"/>
+<circle cx="623.0" cy="145.6" r="4" fill="#8e44ad"/>
+<text x="138.9" y="116.4" font-size="11" fill="#8e44ad">고른 값 z = 3: 0.853 (13 값 중 최댓값)</text>
+<text x="164.8" y="204.7" font-size="11" fill="#8e44ad" text-anchor="middle">z = 5: 0.797</text>
+<text x="80" y="412" font-size="11">본문: 「z 차원 3 ~ 32 에서 F1best 가 뚜렷이 바뀌지 않는다」. SMAP 의 3 ~ 32 범위는 0.797 ~ 0.853 (폭 0.056) 이다.</text>
+<text x="80" y="430" font-size="11">z = 3 이면 그림 4 의 SMAP 순위가 6 개 중 2 위, z = 5 였다면 4 위다 (셈 8). z 는 시험 라벨로 잰 이 곡선에서 골랐다.</text>
+<text x="80" y="448" font-size="11">비교 상대의 점선은 그 방법 한 설정의 값이다. 비교 상대에게 같은 훑기를 했다는 말은 원문에 없다.</text>
+</svg>

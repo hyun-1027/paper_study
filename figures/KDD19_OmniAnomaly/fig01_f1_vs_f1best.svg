@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="760" height="590" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">표 2 의 F1 대 그림 4 의 F1best, 같은 방법 · 같은 데이터셋 16 칸 (내 읽기)</text>
+<rect x="80" y="50" width="520" height="380" fill="none" stroke="#999"/>
+<line x1="80.0" y1="50" x2="80.0" y2="430" stroke="#eee"/>
+<text x="80.0" y="446" text-anchor="middle">0.5</text>
+<line x1="184.0" y1="50" x2="184.0" y2="430" stroke="#eee"/>
+<text x="184.0" y="446" text-anchor="middle">0.6</text>
+<line x1="288.0" y1="50" x2="288.0" y2="430" stroke="#eee"/>
+<text x="288.0" y="446" text-anchor="middle">0.7</text>
+<line x1="392.0" y1="50" x2="392.0" y2="430" stroke="#eee"/>
+<text x="392.0" y="446" text-anchor="middle">0.8</text>
+<line x1="496.0" y1="50" x2="496.0" y2="430" stroke="#eee"/>
+<text x="496.0" y="446" text-anchor="middle">0.9</text>
+<line x1="600.0" y1="50" x2="600.0" y2="430" stroke="#eee"/>
+<text x="600.0" y="446" text-anchor="middle">1</text>
+<line x1="80" y1="430.0" x2="600" y2="430.0" stroke="#eee"/>
+<text x="74" y="434.0" text-anchor="end">0.5</text>
+<line x1="80" y1="354.0" x2="600" y2="354.0" stroke="#eee"/>
+<text x="74" y="358.0" text-anchor="end">0.6</text>
+<line x1="80" y1="278.0" x2="600" y2="278.0" stroke="#eee"/>
+<text x="74" y="282.0" text-anchor="end">0.7</text>
+<line x1="80" y1="202.0" x2="600" y2="202.0" stroke="#eee"/>
+<text x="74" y="206.0" text-anchor="end">0.8</text>
+<line x1="80" y1="126.0" x2="600" y2="126.0" stroke="#eee"/>
+<text x="74" y="130.0" text-anchor="end">0.9</text>
+<line x1="80" y1="50.0" x2="600" y2="50.0" stroke="#eee"/>
+<text x="74" y="54.0" text-anchor="end">1</text>
+<text x="340.0" y="466" text-anchor="middle">표 2 의 F1 (각 방법의 문턱 고르기)</text>
+<text transform="translate(36,240.0) rotate(-90)" text-anchor="middle">그림 4 의 F1best (시험 라벨로 고른 문턱)</text>
+<line x1="80.0" y1="430.0" x2="600.0" y2="50.0" stroke="#bbb" stroke-dasharray="4 3"/>
+<text x="246.4" y="331.2" font-size="11" fill="#777">같으면 이 점선 위</text>
+<circle cx="486.1" cy="133.2" r="5.5" fill="#c0392b" fill-opacity="0.85"/>
+<rect x="141.6" y="379.1" width="10" height="10" fill="#c0392b" fill-opacity="0.85"/>
+<circle cx="146.6" cy="384.1" r="10" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="187.8,282.9 181.8,293.9 193.8,293.9" fill="#c0392b" fill-opacity="0.85"/>
+<polygon points="360.2,195.1 366.2,201.1 360.2,207.1 354.2,201.1" fill="#c0392b" fill-opacity="0.85"/>
+<circle cx="298.9" cy="186.5" r="5.5" fill="#b59a00" fill-opacity="0.85"/>
+<rect x="283.7" y="150.8" width="10" height="10" fill="#b59a00" fill-opacity="0.85"/>
+<polygon points="297.8,250.8 291.8,261.8 303.8,261.8" fill="#b59a00" fill-opacity="0.85"/>
+<polygon points="297.7,219.3 303.7,225.3 297.7,231.3 291.7,225.3" fill="#b59a00" fill-opacity="0.85"/>
+<circle cx="319.0" cy="234.5" r="5.5" fill="#2e8b57" fill-opacity="0.85"/>
+<rect x="260.1" y="244.2" width="10" height="10" fill="#2e8b57" fill-opacity="0.85"/>
+<polygon points="375.6,193.8 369.6,204.8 381.6,204.8" fill="#2e8b57" fill-opacity="0.85"/>
+<polygon points="330.7,201.4 336.7,207.4 330.7,213.4 324.7,207.4" fill="#2e8b57" fill-opacity="0.85"/>
+<circle cx="437.1" cy="161.7" r="5.5" fill="#8e44ad" fill-opacity="0.85"/>
+<rect x="489.9" y="125.6" width="10" height="10" fill="#8e44ad" fill-opacity="0.85"/>
+<circle cx="494.9" cy="130.6" r="10" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="481.1,74.4 475.1,85.4 487.1,85.4" fill="#8e44ad" fill-opacity="0.85"/>
+<polygon points="454.3,129.8 460.3,135.8 454.3,141.8 448.3,135.8" fill="#8e44ad" fill-opacity="0.85"/>
+<rect x="90" y="469" width="10" height="10" fill="#c0392b"/><text x="105" y="478" font-size="11">LSTM-NDT</text>
+<rect x="220" y="469" width="10" height="10" fill="#b59a00"/><text x="235" y="478" font-size="11">DAGMM</text>
+<rect x="350" y="469" width="10" height="10" fill="#2e8b57"/><text x="365" y="478" font-size="11">LSTM-VAE</text>
+<rect x="480" y="469" width="10" height="10" fill="#8e44ad"/><text x="495" y="478" font-size="11">OmniAnomaly</text>
+<text x="90" y="498" font-size="11">모양: 원 SMAP · 네모 MSL · 세모 SMD · 마름모 Total.</text>
+<text x="90" y="516" font-size="11">검은 고리: F1best 가 F1 보다 작은 칸 둘(LSTM-NDT MSL · OmniAnomaly MSL).</text>
+<text x="90" y="534" font-size="11">본문은 「표 2 의 방법들은 F1 과 F1best 사이에 뚜렷한 차이가 없다」 고 적는다. 차는 -0.005 ~ +0.160 이다(셈 5).</text>
+<text x="90" y="552" font-size="11">같은 점수에서 문턱만 훑어 고른 F1best 는 어떤 문턱의 F1 보다도 작을 수 없다.</text>
+</svg>
