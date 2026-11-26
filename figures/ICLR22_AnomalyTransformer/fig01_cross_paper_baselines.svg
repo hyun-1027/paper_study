@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">같은 방법 · 같은 자료 · 같은 점 보정 채점, 두 편이 적은 F1</text>
+<text x="20" y="42" fill="#555">빈 원 = OmniAnomaly 편(KDD 2019) 표 2, 찬 원 = 이 편 표 1. LSTM 줄은 LSTM-NDT(Hundman 2018)와 짝지었다</text>
+<rect x="200" y="60" width="500" height="390" fill="none" stroke="#999"/>
+<line x1="200.0" y1="60" x2="200.0" y2="450" stroke="#eee"/>
+<text x="200.0" y="466" text-anchor="middle">50</text>
+<line x1="311.1" y1="60" x2="311.1" y2="450" stroke="#eee"/>
+<text x="311.1" y="466" text-anchor="middle">60</text>
+<line x1="422.2" y1="60" x2="422.2" y2="450" stroke="#eee"/>
+<text x="422.2" y="466" text-anchor="middle">70</text>
+<line x1="533.3" y1="60" x2="533.3" y2="450" stroke="#eee"/>
+<text x="533.3" y="466" text-anchor="middle">80</text>
+<line x1="644.4" y1="60" x2="644.4" y2="450" stroke="#eee"/>
+<text x="644.4" y="466" text-anchor="middle">90</text>
+<text x="450.0" y="486" text-anchor="middle">F1 (%)</text>
+<text transform="translate(156,255.0) rotate(-90)" text-anchor="middle"></text>
+<text x="450.0" y="502" text-anchor="middle" fill="#555">세로 띠: 이 편 표 1 의 Ours (SMD 92.33 · MSL 93.59 · SMAP 96.69)</text>
+<text x="192" y="94.0" text-anchor="end">OmniAnomaly · SMD</text>
+<line x1="628.6" y1="90.0" x2="591.3" y2="90.0" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="628.6" cy="90.0" r="5" fill="#fff" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="591.3" cy="90.0" r="5" fill="#8e44ad"/>
+<text x="637.6" y="94.0" fill="#333">-3.35</text>
+<line x1="670.3" y1="77.0" x2="670.3" y2="103.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="124.0" text-anchor="end">OmniAnomaly · MSL</text>
+<line x1="643.2" y1="120.0" x2="618.6" y2="120.0" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="643.2" cy="120.0" r="5" fill="#fff" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="618.6" cy="120.0" r="5" fill="#8e44ad"/>
+<text x="652.2" y="124.0" fill="#333">-2.22</text>
+<line x1="684.3" y1="107.0" x2="684.3" y2="133.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="154.0" text-anchor="end">OmniAnomaly · SMAP</text>
+<line x1="581.6" y1="150.0" x2="610.2" y2="150.0" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="581.6" cy="150.0" r="5" fill="#fff" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="610.2" cy="150.0" r="5" fill="#8e44ad"/>
+<text x="619.2" y="154.0" fill="#333">+2.58</text>
+<line x1="718.8" y1="137.0" x2="718.8" y2="163.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="184.0" text-anchor="end">LSTM-VAE · SMD</text>
+<line x1="515.8" y1="180.0" x2="558.9" y2="180.0" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="515.8" cy="180.0" r="5" fill="#fff" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="558.9" cy="180.0" r="5" fill="#2e8b57"/>
+<text x="567.9" y="184.0" fill="#333">+3.88</text>
+<line x1="670.3" y1="167.0" x2="670.3" y2="193.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="214.0" text-anchor="end">LSTM-VAE · MSL</text>
+<line x1="397.8" y1="210.0" x2="562.4" y2="210.0" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="397.8" cy="210.0" r="5" fill="#fff" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="562.4" cy="210.0" r="5" fill="#2e8b57"/>
+<text x="571.4" y="214.0" fill="#333">+14.82</text>
+<line x1="684.3" y1="197.0" x2="684.3" y2="223.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="244.0" text-anchor="end">LSTM-VAE · SMAP</text>
+<line x1="455.3" y1="240.0" x2="512.2" y2="240.0" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="455.3" cy="240.0" r="5" fill="#fff" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="512.2" cy="240.0" r="5" fill="#2e8b57"/>
+<text x="521.2" y="244.0" fill="#333">+5.12</text>
+<line x1="718.8" y1="227.0" x2="718.8" y2="253.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="274.0" text-anchor="end">DAGMM · SMD</text>
+<line x1="432.7" y1="270.0" x2="281.1" y2="270.0" stroke="#b59a00" stroke-width="2"/>
+<circle cx="432.7" cy="270.0" r="5" fill="#fff" stroke="#b59a00" stroke-width="2"/>
+<circle cx="281.1" cy="270.0" r="5" fill="#b59a00"/>
+<text x="441.7" y="274.0" fill="#333">-13.64</text>
+<line x1="670.3" y1="257.0" x2="670.3" y2="283.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="304.0" text-anchor="end">DAGMM · MSL</text>
+<line x1="423.0" y1="300.0" x2="473.6" y2="300.0" stroke="#b59a00" stroke-width="2"/>
+<circle cx="423.0" cy="300.0" r="5" fill="#fff" stroke="#b59a00" stroke-width="2"/>
+<circle cx="473.6" cy="300.0" r="5" fill="#b59a00"/>
+<text x="482.6" y="304.0" fill="#333">+4.55</text>
+<line x1="684.3" y1="287.0" x2="684.3" y2="313.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="334.0" text-anchor="end">DAGMM · SMAP</text>
+<line x1="433.9" y1="330.0" x2="405.7" y2="330.0" stroke="#b59a00" stroke-width="2"/>
+<circle cx="433.9" cy="330.0" r="5" fill="#fff" stroke="#b59a00" stroke-width="2"/>
+<circle cx="405.7" cy="330.0" r="5" fill="#b59a00"/>
+<text x="442.9" y="334.0" fill="#333">-2.54</text>
+<line x1="718.8" y1="317.0" x2="718.8" y2="343.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="364.0" text-anchor="end">LSTM · SMD</text>
+<line x1="315.2" y1="360.0" x2="553.1" y2="360.0" stroke="#c0392b" stroke-width="2"/>
+<circle cx="315.2" cy="360.0" r="5" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+<circle cx="553.1" cy="360.0" r="5" fill="#c0392b"/>
+<text x="562.1" y="364.0" fill="#333">+21.41</text>
+<line x1="670.3" y1="347.0" x2="670.3" y2="373.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="394.0" text-anchor="end">LSTM · MSL</text>
+<line x1="271.1" y1="390.0" x2="577.2" y2="390.0" stroke="#c0392b" stroke-width="2"/>
+<circle cx="271.1" cy="390.0" r="5" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+<circle cx="577.2" cy="390.0" r="5" fill="#c0392b"/>
+<text x="586.2" y="394.0" fill="#333">+27.55</text>
+<line x1="684.3" y1="377.0" x2="684.3" y2="403.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+<text x="192" y="424.0" text-anchor="end">LSTM · SMAP</text>
+<line x1="633.9" y1="420.0" x2="571.0" y2="420.0" stroke="#c0392b" stroke-width="2"/>
+<circle cx="633.9" cy="420.0" r="5" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+<circle cx="571.0" cy="420.0" r="5" fill="#c0392b"/>
+<text x="642.9" y="424.0" fill="#333">-5.66</text>
+<line x1="718.8" y1="407.0" x2="718.8" y2="433.0" stroke="#999" stroke-width="3" opacity="0.5"/>
+</svg>

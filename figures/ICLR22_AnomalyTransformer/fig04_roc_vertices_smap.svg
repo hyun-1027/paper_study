@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="860" height="470" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">그림 3 의 ROC 곡선을 꼭짓점으로 다시 그림 (SMAP 판, 벡터 좌표 읽기)</text>
+<text x="20" y="42" fill="#555">곡선마다 안쪽 꼭짓점이 다섯이고, 마지막 꼭짓점(FPR 0.4 ~ 0.5)에서 (1, 1) 까지는 직선이다</text>
+<rect x="80" y="60" width="360" height="340" fill="none" stroke="#999"/>
+<line x1="80.0" y1="60" x2="80.0" y2="400" stroke="#eee"/>
+<text x="80.0" y="416" text-anchor="middle">0</text>
+<line x1="152.0" y1="60" x2="152.0" y2="400" stroke="#eee"/>
+<text x="152.0" y="416" text-anchor="middle">0.2</text>
+<line x1="224.0" y1="60" x2="224.0" y2="400" stroke="#eee"/>
+<text x="224.0" y="416" text-anchor="middle">0.4</text>
+<line x1="296.0" y1="60" x2="296.0" y2="400" stroke="#eee"/>
+<text x="296.0" y="416" text-anchor="middle">0.6</text>
+<line x1="368.0" y1="60" x2="368.0" y2="400" stroke="#eee"/>
+<text x="368.0" y="416" text-anchor="middle">0.8</text>
+<line x1="440.0" y1="60" x2="440.0" y2="400" stroke="#eee"/>
+<text x="440.0" y="416" text-anchor="middle">1</text>
+<line x1="80" y1="400.0" x2="440" y2="400.0" stroke="#eee"/>
+<text x="74" y="404.0" text-anchor="end">0</text>
+<line x1="80" y1="332.0" x2="440" y2="332.0" stroke="#eee"/>
+<text x="74" y="336.0" text-anchor="end">0.2</text>
+<line x1="80" y1="264.0" x2="440" y2="264.0" stroke="#eee"/>
+<text x="74" y="268.0" text-anchor="end">0.4</text>
+<line x1="80" y1="196.0" x2="440" y2="196.0" stroke="#eee"/>
+<text x="74" y="200.0" text-anchor="end">0.6</text>
+<line x1="80" y1="128.0" x2="440" y2="128.0" stroke="#eee"/>
+<text x="74" y="132.0" text-anchor="end">0.8</text>
+<line x1="80" y1="60.0" x2="440" y2="60.0" stroke="#eee"/>
+<text x="74" y="64.0" text-anchor="end">1</text>
+<text x="260.0" y="436" text-anchor="middle">FPR</text>
+<text transform="translate(36,230.0) rotate(-90)" text-anchor="middle">TPR</text>
+<polyline fill="none" stroke="#8e44ad" stroke-width="2" points="80.0,400.0 83.6,62.6 87.1,61.3 117.1,60.9 192.2,60.2 262.4,60.0 439.9,60.0"/>
+<circle cx="80.0" cy="400.0" r="3" fill="#8e44ad"/>
+<circle cx="83.6" cy="62.6" r="3" fill="#8e44ad"/>
+<circle cx="87.1" cy="61.3" r="3" fill="#8e44ad"/>
+<circle cx="117.1" cy="60.9" r="3" fill="#8e44ad"/>
+<circle cx="192.2" cy="60.2" r="3" fill="#8e44ad"/>
+<circle cx="262.4" cy="60.0" r="3" fill="#8e44ad"/>
+<circle cx="439.9" cy="60.0" r="3" fill="#8e44ad"/>
+<line x1="470" y1="90" x2="495" y2="90" stroke="#8e44ad" stroke-width="2"/>
+<text x="502" y="94">Ours: 꼭짓점 넓이 0.9940</text>
+<polyline fill="none" stroke="#17a2b8" stroke-width="2" points="80.0,400.0 83.7,212.4 87.4,210.4 117.1,203.2 189.5,138.8 230.9,74.9 440.0,60.0"/>
+<circle cx="80.0" cy="400.0" r="3" fill="#17a2b8"/>
+<circle cx="83.7" cy="212.4" r="3" fill="#17a2b8"/>
+<circle cx="87.4" cy="210.4" r="3" fill="#17a2b8"/>
+<circle cx="117.1" cy="203.2" r="3" fill="#17a2b8"/>
+<circle cx="189.5" cy="138.8" r="3" fill="#17a2b8"/>
+<circle cx="230.9" cy="74.9" r="3" fill="#17a2b8"/>
+<circle cx="440.0" cy="60.0" r="3" fill="#17a2b8"/>
+<line x1="470" y1="112" x2="495" y2="112" stroke="#17a2b8" stroke-width="2"/>
+<text x="502" y="116">BeatGAN: 꼭짓점 넓이 0.8580</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="2" points="80.0,400.0 83.3,213.3 87.2,211.9 87.8,211.3 195.5,83.1 255.9,61.4 440.0,60.0"/>
+<circle cx="80.0" cy="400.0" r="3" fill="#c0392b"/>
+<circle cx="83.3" cy="213.3" r="3" fill="#c0392b"/>
+<circle cx="87.2" cy="211.9" r="3" fill="#c0392b"/>
+<circle cx="87.8" cy="211.3" r="3" fill="#c0392b"/>
+<circle cx="195.5" cy="83.1" r="3" fill="#c0392b"/>
+<circle cx="255.9" cy="61.4" r="3" fill="#c0392b"/>
+<circle cx="440.0" cy="60.0" r="3" fill="#c0392b"/>
+<line x1="470" y1="134" x2="495" y2="134" stroke="#c0392b" stroke-width="2"/>
+<text x="502" y="138">Deep-SVDD: 꼭짓점 넓이 0.9039</text>
+<polyline fill="none" stroke="#2e8b57" stroke-width="2" points="80.0,400.0 83.6,174.8 87.3,90.7 116.4,66.8 185.4,66.8 257.7,60.0 440.0,60.0"/>
+<circle cx="80.0" cy="400.0" r="3" fill="#2e8b57"/>
+<circle cx="83.6" cy="174.8" r="3" fill="#2e8b57"/>
+<circle cx="87.3" cy="90.7" r="3" fill="#2e8b57"/>
+<circle cx="116.4" cy="66.8" r="3" fill="#2e8b57"/>
+<circle cx="185.4" cy="66.8" r="3" fill="#2e8b57"/>
+<circle cx="257.7" cy="60.0" r="3" fill="#2e8b57"/>
+<circle cx="440.0" cy="60.0" r="3" fill="#2e8b57"/>
+<line x1="470" y1="156" x2="495" y2="156" stroke="#2e8b57" stroke-width="2"/>
+<text x="502" y="160">LSTM-VAE: 꼭짓점 넓이 0.9806</text>
+<text x="470" y="200" fill="#555">캡션의 문턱 몫 r: 0.5 · 1 · 1.5 · 2 · 10 · 20 · 30%</text>
+<text x="470" y="220" fill="#555">Ours 안쪽 꼭짓점의 FPR: 0.010 · 0.020 · 0.103 · 0.312 · 0.507</text>
+</svg>

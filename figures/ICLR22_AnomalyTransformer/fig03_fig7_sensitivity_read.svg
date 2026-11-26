@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="860" height="470" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">그림 7 을 벡터 좌표로 읽은 값: 고른 값(창 100 · lambda 3)과 표 1 의 SMAP 값</text>
+<text x="20" y="42" fill="#555">큰 점 = 고른 값의 자리. 검은 테두리 마름모 = 표 1 의 SMAP F1 96.69 (그림 7 · 표 2 는 96.90)</text>
+<rect x="70" y="70" width="330" height="320" fill="none" stroke="#999"/>
+<line x1="70.0" y1="70" x2="70.0" y2="390" stroke="#eee"/>
+<text x="70.0" y="406" text-anchor="middle">50</text>
+<line x1="136.0" y1="70" x2="136.0" y2="390" stroke="#eee"/>
+<text x="136.0" y="406" text-anchor="middle">100</text>
+<line x1="202.0" y1="70" x2="202.0" y2="390" stroke="#eee"/>
+<text x="202.0" y="406" text-anchor="middle">150</text>
+<line x1="268.0" y1="70" x2="268.0" y2="390" stroke="#eee"/>
+<text x="268.0" y="406" text-anchor="middle">200</text>
+<line x1="334.0" y1="70" x2="334.0" y2="390" stroke="#eee"/>
+<text x="334.0" y="406" text-anchor="middle">250</text>
+<line x1="400.0" y1="70" x2="400.0" y2="390" stroke="#eee"/>
+<text x="400.0" y="406" text-anchor="middle">300</text>
+<line x1="70" y1="390.0" x2="400" y2="390.0" stroke="#eee"/>
+<text x="64" y="394.0" text-anchor="end">85</text>
+<line x1="70" y1="283.3" x2="400" y2="283.3" stroke="#eee"/>
+<text x="64" y="287.3" text-anchor="end">90</text>
+<line x1="70" y1="176.7" x2="400" y2="176.7" stroke="#eee"/>
+<text x="64" y="180.7" text-anchor="end">95</text>
+<line x1="70" y1="70.0" x2="400" y2="70.0" stroke="#eee"/>
+<text x="64" y="74.0" text-anchor="end">100</text>
+<text x="235.0" y="426" text-anchor="middle">창 크기</text>
+<text transform="translate(26,230.0) rotate(-90)" text-anchor="middle">F1 (%)</text>
+<rect x="490" y="70" width="330" height="320" fill="none" stroke="#999"/>
+<line x1="490.0" y1="70" x2="490.0" y2="390" stroke="#eee"/>
+<text x="490.0" y="406" text-anchor="middle">0</text>
+<line x1="545.0" y1="70" x2="545.0" y2="390" stroke="#eee"/>
+<text x="545.0" y="406" text-anchor="middle">1</text>
+<line x1="600.0" y1="70" x2="600.0" y2="390" stroke="#eee"/>
+<text x="600.0" y="406" text-anchor="middle">2</text>
+<line x1="655.0" y1="70" x2="655.0" y2="390" stroke="#eee"/>
+<text x="655.0" y="406" text-anchor="middle">3</text>
+<line x1="710.0" y1="70" x2="710.0" y2="390" stroke="#eee"/>
+<text x="710.0" y="406" text-anchor="middle">4</text>
+<line x1="765.0" y1="70" x2="765.0" y2="390" stroke="#eee"/>
+<text x="765.0" y="406" text-anchor="middle">5</text>
+<line x1="820.0" y1="70" x2="820.0" y2="390" stroke="#eee"/>
+<text x="820.0" y="406" text-anchor="middle">6</text>
+<line x1="490" y1="390.0" x2="820" y2="390.0" stroke="#eee"/>
+<text x="484" y="394.0" text-anchor="end">65</text>
+<line x1="490" y1="344.3" x2="820" y2="344.3" stroke="#eee"/>
+<text x="484" y="348.3" text-anchor="end">70</text>
+<line x1="490" y1="298.6" x2="820" y2="298.6" stroke="#eee"/>
+<text x="484" y="302.6" text-anchor="end">75</text>
+<line x1="490" y1="252.9" x2="820" y2="252.9" stroke="#eee"/>
+<text x="484" y="256.9" text-anchor="end">80</text>
+<line x1="490" y1="207.1" x2="820" y2="207.1" stroke="#eee"/>
+<text x="484" y="211.1" text-anchor="end">85</text>
+<line x1="490" y1="161.4" x2="820" y2="161.4" stroke="#eee"/>
+<text x="484" y="165.4" text-anchor="end">90</text>
+<line x1="490" y1="115.7" x2="820" y2="115.7" stroke="#eee"/>
+<text x="484" y="119.7" text-anchor="end">95</text>
+<line x1="490" y1="70.0" x2="820" y2="70.0" stroke="#eee"/>
+<text x="484" y="74.0" text-anchor="end">100</text>
+<text x="655.0" y="426" text-anchor="middle">손실 무게 lambda</text>
+<text transform="translate(446,230.0) rotate(-90)" text-anchor="middle">F1 (%)</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="2" points="70.0,128.0 136.0,233.6 202.0,270.5 268.0,237.3 334.0,295.3 400.0,260.5"/>
+<circle cx="70.0" cy="128.0" r="2.5" fill="#c0392b"/>
+<circle cx="136.0" cy="233.6" r="5" fill="#c0392b"/>
+<circle cx="202.0" cy="270.5" r="2.5" fill="#c0392b"/>
+<circle cx="268.0" cy="237.3" r="2.5" fill="#c0392b"/>
+<circle cx="334.0" cy="295.3" r="2.5" fill="#c0392b"/>
+<circle cx="400.0" cy="260.5" r="2.5" fill="#c0392b"/>
+<polyline fill="none" stroke="#c0392b" stroke-width="2" points="490.0,250.7 545.0,145.9 600.0,157.1 655.0,140.1 710.0,139.8 765.0,140.0 820.0,151.0"/>
+<circle cx="490.0" cy="250.7" r="2.5" fill="#c0392b"/>
+<circle cx="545.0" cy="145.9" r="2.5" fill="#c0392b"/>
+<circle cx="600.0" cy="157.1" r="2.5" fill="#c0392b"/>
+<circle cx="655.0" cy="140.1" r="5" fill="#c0392b"/>
+<circle cx="710.0" cy="139.8" r="2.5" fill="#c0392b"/>
+<circle cx="765.0" cy="140.0" r="2.5" fill="#c0392b"/>
+<circle cx="820.0" cy="151.0" r="2.5" fill="#c0392b"/>
+<polyline fill="none" stroke="#8e44ad" stroke-width="2" points="70.0,314.3 136.0,206.7 202.0,290.6 268.0,305.3 334.0,328.3 400.0,348.2"/>
+<circle cx="70.0" cy="314.3" r="2.5" fill="#8e44ad"/>
+<circle cx="136.0" cy="206.7" r="5" fill="#8e44ad"/>
+<circle cx="202.0" cy="290.6" r="2.5" fill="#8e44ad"/>
+<circle cx="268.0" cy="305.3" r="2.5" fill="#8e44ad"/>
+<circle cx="334.0" cy="328.3" r="2.5" fill="#8e44ad"/>
+<circle cx="400.0" cy="348.2" r="2.5" fill="#8e44ad"/>
+<polyline fill="none" stroke="#8e44ad" stroke-width="2" points="490.0,346.0 545.0,157.6 600.0,146.3 655.0,128.6 710.0,138.2 765.0,148.8 820.0,159.9"/>
+<circle cx="490.0" cy="346.0" r="2.5" fill="#8e44ad"/>
+<circle cx="545.0" cy="157.6" r="2.5" fill="#8e44ad"/>
+<circle cx="600.0" cy="146.3" r="2.5" fill="#8e44ad"/>
+<circle cx="655.0" cy="128.6" r="5" fill="#8e44ad"/>
+<circle cx="710.0" cy="138.2" r="2.5" fill="#8e44ad"/>
+<circle cx="765.0" cy="148.8" r="2.5" fill="#8e44ad"/>
+<circle cx="820.0" cy="159.9" r="2.5" fill="#8e44ad"/>
+<polyline fill="none" stroke="#e67e22" stroke-width="2" points="70.0,365.3 136.0,136.1 202.0,154.9 268.0,159.6 334.0,176.2 400.0,170.5"/>
+<circle cx="70.0" cy="365.3" r="2.5" fill="#e67e22"/>
+<circle cx="136.0" cy="136.1" r="5" fill="#e67e22"/>
+<circle cx="202.0" cy="154.9" r="2.5" fill="#e67e22"/>
+<circle cx="268.0" cy="159.6" r="2.5" fill="#e67e22"/>
+<circle cx="334.0" cy="176.2" r="2.5" fill="#e67e22"/>
+<circle cx="400.0" cy="170.5" r="2.5" fill="#e67e22"/>
+<polyline fill="none" stroke="#e67e22" stroke-width="2" points="490.0,293.9 545.0,126.5 600.0,121.8 655.0,98.3 710.0,118.0 765.0,128.1 820.0,134.2"/>
+<circle cx="490.0" cy="293.9" r="2.5" fill="#e67e22"/>
+<circle cx="545.0" cy="126.5" r="2.5" fill="#e67e22"/>
+<circle cx="600.0" cy="121.8" r="2.5" fill="#e67e22"/>
+<circle cx="655.0" cy="98.3" r="5" fill="#e67e22"/>
+<circle cx="710.0" cy="118.0" r="2.5" fill="#e67e22"/>
+<circle cx="765.0" cy="128.1" r="2.5" fill="#e67e22"/>
+<circle cx="820.0" cy="134.2" r="2.5" fill="#e67e22"/>
+<polyline fill="none" stroke="#2e8b57" stroke-width="2" points="70.0,331.1 136.0,196.5 202.0,230.9 268.0,237.0 334.0,250.1 400.0,263.9"/>
+<circle cx="70.0" cy="331.1" r="2.5" fill="#2e8b57"/>
+<circle cx="136.0" cy="196.5" r="5" fill="#2e8b57"/>
+<circle cx="202.0" cy="230.9" r="2.5" fill="#2e8b57"/>
+<circle cx="268.0" cy="237.0" r="2.5" fill="#2e8b57"/>
+<circle cx="334.0" cy="250.1" r="2.5" fill="#2e8b57"/>
+<circle cx="400.0" cy="263.9" r="2.5" fill="#2e8b57"/>
+<polyline fill="none" stroke="#2e8b57" stroke-width="2" points="490.0,258.9 545.0,139.9 600.0,130.0 655.0,124.2 710.0,136.3 765.0,142.8 820.0,143.3"/>
+<circle cx="490.0" cy="258.9" r="2.5" fill="#2e8b57"/>
+<circle cx="545.0" cy="139.9" r="2.5" fill="#2e8b57"/>
+<circle cx="600.0" cy="130.0" r="2.5" fill="#2e8b57"/>
+<circle cx="655.0" cy="124.2" r="5" fill="#2e8b57"/>
+<circle cx="710.0" cy="136.3" r="2.5" fill="#2e8b57"/>
+<circle cx="765.0" cy="142.8" r="2.5" fill="#2e8b57"/>
+<circle cx="820.0" cy="143.3" r="2.5" fill="#2e8b57"/>
+<polyline fill="none" stroke="#2c3e90" stroke-width="2" points="70.0,147.0 136.0,115.0 202.0,120.1 268.0,128.0 334.0,114.2 400.0,133.1"/>
+<circle cx="70.0" cy="147.0" r="2.5" fill="#2c3e90"/>
+<circle cx="136.0" cy="115.0" r="5" fill="#2c3e90"/>
+<circle cx="202.0" cy="120.1" r="2.5" fill="#2c3e90"/>
+<circle cx="268.0" cy="128.0" r="2.5" fill="#2c3e90"/>
+<circle cx="334.0" cy="114.2" r="2.5" fill="#2c3e90"/>
+<circle cx="400.0" cy="133.1" r="2.5" fill="#2c3e90"/>
+<polyline fill="none" stroke="#2c3e90" stroke-width="2" points="490.0,252.4 545.0,96.8 600.0,94.4 655.0,89.3 710.0,95.3 765.0,95.6 820.0,93.5"/>
+<circle cx="490.0" cy="252.4" r="2.5" fill="#2c3e90"/>
+<circle cx="545.0" cy="96.8" r="2.5" fill="#2c3e90"/>
+<circle cx="600.0" cy="94.4" r="2.5" fill="#2c3e90"/>
+<circle cx="655.0" cy="89.3" r="5" fill="#2c3e90"/>
+<circle cx="710.0" cy="95.3" r="2.5" fill="#2c3e90"/>
+<circle cx="765.0" cy="95.6" r="2.5" fill="#2c3e90"/>
+<circle cx="820.0" cy="93.5" r="2.5" fill="#2c3e90"/>
+<polygon points="136.0,134.6 142.0,140.6 136.0,146.6 130.0,140.6" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="655.0,94.3 661.0,100.3 655.0,106.3 649.0,100.3" fill="none" stroke="#000" stroke-width="1.5"/>
+<line x1="80" y1="440" x2="102" y2="440" stroke="#c0392b" stroke-width="2"/>
+<text x="108" y="444">SMD</text>
+<line x1="200" y1="440" x2="222" y2="440" stroke="#8e44ad" stroke-width="2"/>
+<text x="228" y="444">MSL</text>
+<line x1="320" y1="440" x2="342" y2="440" stroke="#e67e22" stroke-width="2"/>
+<text x="348" y="444">SMAP</text>
+<line x1="440" y1="440" x2="462" y2="440" stroke="#2e8b57" stroke-width="2"/>
+<text x="468" y="444">SWaT</text>
+<line x1="560" y1="440" x2="582" y2="440" stroke="#2c3e90" stroke-width="2"/>
+<text x="588" y="444">PSM</text>
+</svg>
