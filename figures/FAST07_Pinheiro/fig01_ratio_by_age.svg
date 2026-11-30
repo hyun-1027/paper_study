@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold">신호가 있는 디스크의 AFR 은 없는 디스크의 몇 배인가 — 나이 묶음마다</text>
+<text x="20" y="46" fill="#555">내 셈 1. 원문 그림 6 · 7 · 9 · 10 의 막대 높이를 픽셀로 읽어 나눴다. 세로축은 로그 눈금. 회색 띠와 선은 본문 문장이다</text>
+<line x1="80" y1="400.0" x2="720" y2="400.0" stroke="#ececec"/>
+<text x="72" y="404.0" text-anchor="end" fill="#555">1</text>
+<line x1="80" y1="338.0" x2="720" y2="338.0" stroke="#ececec"/>
+<text x="72" y="342.0" text-anchor="end" fill="#555">2</text>
+<line x1="80" y1="301.7" x2="720" y2="301.7" stroke="#ececec"/>
+<text x="72" y="305.7" text-anchor="end" fill="#555">3</text>
+<line x1="80" y1="256.0" x2="720" y2="256.0" stroke="#ececec"/>
+<text x="72" y="260.0" text-anchor="end" fill="#555">5</text>
+<line x1="80" y1="194.0" x2="720" y2="194.0" stroke="#ececec"/>
+<text x="72" y="198.0" text-anchor="end" fill="#555">10</text>
+<line x1="80" y1="132.0" x2="720" y2="132.0" stroke="#ececec"/>
+<text x="72" y="136.0" text-anchor="end" fill="#555">20</text>
+<line x1="80" y1="70.0" x2="720" y2="70.0" stroke="#ececec"/>
+<text x="72" y="74.0" text-anchor="end" fill="#555">40</text>
+<text x="22" y="235" transform="rotate(-90 22 235)" text-anchor="middle" fill="#555">오류 있음 AFR / 오류 없음 AFR (배)</text>
+<rect x="80" y="239.7" width="640" height="62.0" fill="#d9d9d9" fill-opacity="0.45"/>
+<text x="728" y="274.7" fill="#555">본문: 재할당 「3~6배」</text>
+<line x1="80" y1="194.0" x2="720" y2="194.0" stroke="#8a8a8a" stroke-dasharray="5 4" stroke-width="1.5"/>
+<text x="728" y="198.0" fill="#555">본문: 스캔 오류 「열 배」</text>
+<text x="120.0" y="422" text-anchor="middle" fill="#333">3 달</text>
+<text x="213.3" y="422" text-anchor="middle" fill="#333">6 달</text>
+<text x="306.7" y="422" text-anchor="middle" fill="#333">1 년</text>
+<text x="400.0" y="422" text-anchor="middle" fill="#333">2 년</text>
+<text x="493.3" y="422" text-anchor="middle" fill="#333">3 년</text>
+<text x="586.7" y="422" text-anchor="middle" fill="#333">4 년</text>
+<text x="680.0" y="422" text-anchor="middle" fill="#333">5 년</text>
+<text x="400" y="444" text-anchor="middle" fill="#555">고장 때의 나이 묶음 (원문 그림 2 와 같은 묶음)</text>
+<polyline points="213.3,85.9 306.7,122.0 400.0,191.7 493.3,218.2 586.7,275.5" fill="none" stroke="#257de0" stroke-width="2"/>
+<circle cx="213.3" cy="85.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="306.7" cy="122.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="400.0" cy="191.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="493.3" cy="218.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="586.7" cy="275.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline points="120.0,191.8 213.3,181.5 306.7,200.3 400.0,223.9 493.3,246.4 586.7,323.2 680.0,315.6" fill="none" stroke="#f47230" stroke-width="2"/>
+<rect x="115.5" y="187.3" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="208.8" y="177.0" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="302.2" y="195.8" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="395.5" y="219.4" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="488.8" y="241.9" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="582.2" y="318.7" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="675.5" y="311.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="213.3,159.2 306.7,127.5 400.0,153.5 493.3,267.1 586.7,347.4 680.0,346.4" fill="none" stroke="#00b894" stroke-width="2"/>
+<path d="M213.3,153.2 L219.3,159.2 L213.3,165.2 L207.3,159.2 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M306.7,121.5 L312.7,127.5 L306.7,133.5 L300.7,127.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M400.0,147.5 L406.0,153.5 L400.0,159.5 L394.0,153.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M493.3,261.1 L499.3,267.1 L493.3,273.1 L487.3,267.1 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M586.7,341.4 L592.7,347.4 L586.7,353.4 L580.7,347.4 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M680.0,340.4 L686.0,346.4 L680.0,352.4 L674.0,346.4 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polyline points="213.3,87.6 306.7,103.9 400.0,174.1 493.3,220.3 586.7,271.4" fill="none" stroke="#f2a600" stroke-width="2"/>
+<path d="M213.3,81.6 L219.3,92.6 L207.3,92.6 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M306.7,97.9 L312.7,108.9 L300.7,108.9 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M400.0,168.1 L406.0,179.1 L394.0,179.1 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M493.3,214.3 L499.3,225.3 L487.3,225.3 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M586.7,265.4 L592.7,276.4 L580.7,276.4 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<text x="598.7" y="275.4" fill="#222">유예</text>
+<text x="598.7" y="290.4" fill="#222">스캔 오류</text>
+<text x="692.0" y="319.6" fill="#222">재할당</text>
+<text x="692.0" y="350.4" fill="#222">오프라인 재할당</text>
+<circle cx="80.0" cy="476.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="92" y="480" fill="#222">스캔 오류</text>
+<rect x="225.5" y="471.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="242" y="480" fill="#222">재할당</text>
+<path d="M380.0,470.0 L386.0,476.0 L380.0,482.0 L374.0,476.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="480" fill="#222">오프라인 재할당</text>
+<path d="M530.0,470.0 L536.0,481.0 L524.0,481.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<text x="542" y="480" fill="#222">유예</text>
+</svg>
