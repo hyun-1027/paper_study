@@ -57,6 +57,7 @@
 | **OmniAnomaly** — Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network | KDD 2019 (읽은 파일은 교신 저자 연구실이 올린 camera-ready 10 쪽, ACM 머리글 있음. ACM DL 판은 받지 못했다) | 장치 하나의 센서 여럿을 한 벡터로 묶어, GRU 기억과 VAE 의 잠재 $z$(3 차원)를 함께 둔 순환 생성 모형으로 배운다. qnet 에서는 $z_{t-1}$ 을 GRU 기억에 이어 붙이고, pnet 에서는 $z$ 의 사전 분포를 선형 가우스 상태 모형으로 두며, qnet 의 $z$ 는 평면 흐름 20 단을 거친다. 점수는 창 100 걸음으로 복원한 $x_t$ 의 로그 확률, 문턱은 학습 점수의 아래 꼬리에 맞춘 POT, 풀이는 차원별 로그 확률의 순서다. SMAP · MSL · SMD 합친 자료에서 점 보정 F1 0.8599 로 LSTM-NDT(0.7694)보다 0.09 높다 | 큰 틀 시계열 이상 탐지의 셋째 칸. Telemanom 이 채널마다 따로 두고 점 예측 하나만 낸 자리를, 채널 여럿을 한 확률 모형에 넣어 받는다. **표 2 의 LSTM-VAE · SMD 재현율 0.7075 가 같은 줄 F1 과도 Total 줄과도 맞지 않고 0.7764 면 셋이 함께 맞는다는 것(옆 Total 열 값과 같음), 본문의 「F1 과 F1best 차가 뚜렷하지 않다」 가 그림 4 와 견줘 −0.005 \~ +0.160 이고 두 칸은 F1best 가 F1 보다 작다는 것(벡터 좌표로 읽음), F1best · 떼어 보기 · $z$ 차원 · POT 낮은 분위수가 시험 라벨로 정해졌고 $z$ = 3 이 SMAP 곡선의 최댓값이라는 것, 점 보정 아래 무작위 경보도 긴 구간 하나에서 F1 0.840 을 받는 작은 예, SMAP · MSL 의 「실체」 가 Telemanom 의 채널 하나(차원 = 채널 값 + 명령 원-핫)라는 것, 4.1절이 상태 모형을 qnet 에 있다고 적어 그림 3 · 5.2.2절과 어긋난다는 것, 반복 실행이 없다는 것을 짚어 두었다** | [KDD19_OmniAnomaly](notes/KDD19_OmniAnomaly_Robust_Anomaly_Detection_for_Multivariate_Time_Series_through_Stochastic_Recurrent_Neural_Network.md) |
 | **Anomaly Transformer** — Time Series Anomaly Detection with Association Discrepancy | ICLR 2022 (읽은 파일은 arXiv v5 20 쪽, ICLR 머리글. v4 와 본문이 같고 감사의 글만 더했다. 첫 판 v1 과 대조했다. OpenReview PDF 는 받지 못했다) | 시계열을 길이 100 의 겹치지 않는 창으로 잘라 Transformer(3 층, 512 차원)로 복원하고, 주의층을 둘로 갈라 자기 주의 지도(계열 연관)와 점마다 폭을 배우는 가우스 핵(사전 연관)을 낸다. 둘의 대칭 KL(연관 어긋남)이 이상에서 작다는 관찰을 쓰고, 가우스는 주의 쪽으로 당기고 주의는 가우스에서 밀어내는 최소최대 학습으로 차를 키운다. 점수는 창 안 Softmax(−어긋남) x 복원 오차, 문턱은 검증 점수의 위 r(0.1 \~ 1%). 다섯 자료에서 점 보정 F1 92.33 \~ 97.89 로 비교 상대 15 개보다 3.90 \~ 8.94 높다 | 큰 틀 시계열 이상 탐지의 넷째 칸. OmniAnomaly 의 순환 기억을 주의로 바꾸고 점수에 주의 분포를 넣는다. **표 1 의 P · R 과 이상 비율로 거꾸로 센 시험 정상 점의 경보 몫이 SMD · MSL · SMAP · PSM 에서 r 과 0.21 백분율 점 안이라 정밀도가 규약으로 정해진다는 것, 같은 경보 몫의 무작위 경보가 구간 길이 1,000 점에서 F1 0.943 \~ 0.987(SWaT 제외)을 받는다는 셈(SMAP 평균 구간 793 점이면 0.967), 같은 비교 상대의 값이 OmniAnomaly 편과 −13.64 \~ +27.55 다르다는 것, 최종 모형의 SMAP F1 이 표 1 의 96.69 와 표 2 · 그림 7 의 96.90 두 값이고 평균 94.96 은 96.90 에서 나온다는 것, 표 11 의 SMAP · PSM 줄이 같은 세 값이라는 것, 창 100 · λ 3 이 시험 F1 곡선의 최댓값 자리라는 것(벡터 좌표로 읽음), 그림 3 의 AUC 가 문턱 다섯 꼭짓점의 넓이이고 그 0.49 \~ 0.58 이 마지막 꼭짓점 뒤 직선 아래라는 것, 반복 실행이 없다는 것을 짚어 두었다** | [ICLR22_AnomalyTransformer](notes/ICLR22_AnomalyTransformer_Time_Series_Anomaly_Detection_with_Association_Discrepancy.md) |
 | **Wu · Keogh** — Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress | IEEE TKDE 2021 조기 공개(DOI 10.1109/TKDE.2021.3112126), ICDE 2022 확장 초록 (읽은 파일은 arXiv v5 9 쪽. 첫 판 v1 과 대조했다. IEEE Xplore 판은 받지 않았다) | 시계열 이상 탐지 논문 대부분이 쓰는 공개 자료 넷(야후 · Numenta · NASA · OMNI)에 결함 넷이 있다고 적는다: MATLAB 한 줄로 풀리는 사소함 · 현실에 없는 이상 밀도 · 잘못 붙은 라벨 · 이상이 계열 끝에 몰리는 치우침. 야후 367 계열 가운데 316 계열(86.1%)이 한 줄 식으로 풀리고(표 1), 나머지는 보기 그림으로 보인다. 계열마다 이상이 하나인 UCR 자료 모음을 내고, 옛 자료를 버리라는 것을 포함한 처방 다섯을 적는다. **새 모음에서 방법을 돌린 결과는 없다** | 큰 틀 시계열 이상 탐지의 덧 칸. 뒤 세 편이 쓴 SMAP · MSL · SMD 자체를 따진다. **원문의 보기를 공개 라벨 파일로 맞춰 본 것(SMD 그림 1 의 한 줄 식 셋은 라벨 밖 경보 0 이지만 구간 3 개 가운데 6 점 구간을 놓친다는 것, 「절반이 넘는다」 고 든 D-2 는 49.1% 라는 것, 「Mars Science Laboratory」 의 G-1 은 라벨 파일에서 SMAP 이라는 것, machine-2-5 의 21 구간이 시험 길이의 86.8% 폭에 퍼져 있다는 것), 라벨 파일의 P-2 가 두 줄이고 그 둘을 빼면 SMAP 시험이 427,617 점(53 채널)이라는 것, 라벨 파일의 이상 비율 12.79% · 10.53% 가 Anomaly Transformer 쪽과 맞고 OmniAnomaly 쪽과 다르다는 것, SMAP 은 길이 1,000 점 넘는 구간 18 개가 이상 점의 86.5% 라 실제 구간 길이로 센 점 보정 무작위 바닥이 Anomaly Transformer 의 경보 몫에서 F1 95.61 · 89.61 이고 그 편 표 1 의 비교 상대 셋은 각자의 경보 몫 바닥보다 0.86 \~ 8.58 낮다는 것, 표 1 의 k · c · b 는 계열마다 라벨로 찾은 값이고 「푼다」 의 정의가 없다는 것, 그림 10 의 막대 합이 64 라는 것(벡터 좌표로 읽음)을 짚어 두었다** | [TKDE21_WuKeogh](notes/TKDE21_WuKeogh_Current_Time_Series_Anomaly_Detection_Benchmarks_are_Flawed_and_are_Creating_the_Illusion_of_Progress.md) |
+| **Pinheiro · Weber · Barroso** — Failure Trends in a Large Disk Drive Population | FAST 2007, 17-29쪽 (읽은 파일은 USENIX 발표집 판 13 쪽. Google 사본과 본문 글자 · 그림 2 \~ 14 의 픽셀이 같다) | Google 데이터센터의 소비자용 디스크 10 만 대 넘게를 9 달 지켜보고(고장은 수리 절차에서 교체된 것), 나이 · 사용률 · 온도 · SMART 신호와 고장의 관계를 그림 13 장으로 보인다. 온도 · 사용률은 앞선 연구가 말한 만큼 고장과 엮이지 않았고, SMART 네 신호(스캔 오류 · 재할당 · 오프라인 재할당 · 유예)는 첫 값 뒤 60 일 안 고장을 14 \~ 39 배로 올린다. 그런데 고장 디스크의 56% 넘게가 네 신호 모두 0, SMART 전부로도 36% 넘게가 신호 0 이라 SMART 만으로는 디스크 하나하나를 맞히기 어렵다고 맺는다. **예측 모형의 결과는 없다** | 큰 틀 디스크 고장 예측의 첫 칸. Wu · Keogh 노트가 남긴 「고장까지 돌린 기록의 기준선」 을 실제 고장 기록에서 본다. **그림을 픽셀로 읽어, 재할당 「3 \~ 6 배」 와 달리 나이 묶음 일곱의 배수가 2.36 \~ 11.50 이고 범위 안은 하나라는 것, 스캔 「열 배」 는 묶음마다 4.02 \~ 33.47 이라는 것, 기준 그림 2 의 2 년 AFR 7.98% 가 9 달 창 그림 5 의 같은 묶음 위 끝 3.04% 의 2.6 배라는 것, 본문의 「가진 몫」 과 그림 14 를 맞대면 재할당 규칙이 고장의 39.9% 를 잡고 건강한 디스크의 8.2% 에 경보를 낸다는 것(원문은 경보 몫을 어디에도 적지 않는다), 탐색 오류는 전체의 72% 넘게인데 고장 디스크의 30.2% 라는 것, 네 신호의 합집합이 재할당 하나보다 4.11 점 아래만 크다는 것, 생존 곡선 넷이 0.94 \~ 0.97 에서 출발해 첫 신호 뒤 하루 반 안에 3.2 \~ 6.1% 가 교체된다는 것, 60 일 배수를 곡선에서 다시 내면 24.5 \~ 56.3 배로 원문과 다르다는 것을 짚어 두었다** | [FAST07_Pinheiro](notes/FAST07_Pinheiro_Failure_Trends_in_a_Large_Disk_Drive_Population.md) |
 
 ### 다른 저장소에 노트가 있는 것
 
@@ -74,7 +75,17 @@
 
 ## 아직 안 읽음 — 큰 틀
 
-**마지막으로 읽은 큰 틀은 시계열 이상 탐지 · 고장 예측이다.** 2026-11-18 에 골랐고 같은 날 첫 칸 Kalman 을 읽었다(Lukesh 2002 재입력판, Yale 사본). 2026-11-23 에 둘째 칸 Telemanom 을 읽었다(arXiv v3, camera-ready). 2026-11-24 에 셋째 칸 OmniAnomaly 를 읽었다(저자 연구실의 camera-ready). 2026-11-26 에 넷째 칸 Anomaly Transformer 를 읽었다(arXiv v5, ICLR 머리글). 2026-11-27 에 덧 칸 Wu · Keogh 를 읽었다(arXiv v5). **이 큰 틀을 다 읽었고, 다음 큰 틀은 아직 정하지 않았다.**
+**지금 읽는 큰 틀은 디스크 고장 예측이다.** 2026-11-30 에 골랐고 같은 날 첫 칸 Pinheiro 외(FAST 2007)를 읽었다(USENIX 발표집 판). **다음 칸은 Botezatu 외(KDD 2016)다.** 읽은 편이 따로 만드는 디스크 고장 예측 실험(Backblaze 공개 SMART 자료)의 설계 근거가 된다. 실험은 이 저장소 밖에서 하고, 이 저장소의 노트는 지금처럼 원문의 실험을 분석만 한다.
+
+| 칸 | 논문 | 왜 이 자리 |
+|---|---|---|
+| 1 | Pinheiro · Weber · Barroso, 「Failure Trends in a Large Disk Drive Population」, FAST 2007 | 큰 모집단에서 SMART 신호와 고장의 관계를 센다. 「SMART 만으로는 재현율에 위 끝이 있다」 는 출발점 |
+| 2 | Botezatu 외, 「Predicting Disk Replacement towards Reliable Data Centers」, KDD 2016 | 1 이 모형 없이 멈춘 자리. SMART 로 교체를 예측하는 모형을 만들어 정한 경보 몫에서 재고, 다른 제조사로 옮긴다 |
+| 3 | Xu 외, 「Improving Service Availability of Cloud Systems by Predicting Disk Error」, USENIX ATC 2018 | 무작위로 나눈 시험과 시간으로 나눈 시험의 차이. 경보 몫을 고정한 탐지율 |
+| 4 | Lu 외, 「Making Disk Failure Predictions SMARTer!」, FAST 2020 | 1 이 앞으로 할 일로 적은 「SMART 밖 신호」(성능 지표 · 자리 정보)를 더한다 |
+| 덧 | Lyu 외, 「An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions」, ACM TOSEM 2021 | 2 \~ 4 의 평가 분할 자체를 따진다. 넷을 다 읽은 뒤 읽는다 |
+
+> 2026-11-30 디스크 고장 예측을 고르기 전의 판: 「마지막으로 읽은 큰 틀은 시계열 이상 탐지 · 고장 예측이다. 2026-11-18 에 골랐고 같은 날 첫 칸 Kalman 을 읽었다(Lukesh 2002 재입력판, Yale 사본). 2026-11-23 에 둘째 칸 Telemanom 을 읽었다(arXiv v3, camera-ready). 2026-11-24 에 셋째 칸 OmniAnomaly 를 읽었다(저자 연구실의 camera-ready). 2026-11-26 에 넷째 칸 Anomaly Transformer 를 읽었다(arXiv v5, ICLR 머리글). 2026-11-27 에 덧 칸 Wu · Keogh 를 읽었다(arXiv v5). 이 큰 틀을 다 읽었고, 다음 큰 틀은 아직 정하지 않았다.」
 
 > 2026-11-27 Wu · Keogh 를 읽기 전의 판: 「2026-11-26 에 넷째 칸 Anomaly Transformer 를 읽었다(arXiv v5, ICLR 머리글). **남은 것은 덧 칸 Wu · Keogh 하나다.**」
 
@@ -85,6 +96,8 @@
 > 2026-11-23 Telemanom 을 읽기 전의 판: 「2026-11-18 에 골랐고 같은 날 첫 칸 Kalman 을 읽었다(Lukesh 2002 재입력판, Yale 사본). **다음 칸은 Telemanom 이다.**」
 
 > 2026-11-18 Kalman 을 읽기 전의 판: 「**다음 큰 틀은 시계열 이상 탐지 · 고장 예측이다.** 2026-11-18 에 골랐고, 2026-11-25 뒤에 첫 칸부터 읽는다.」
+
+끝난 큰 틀 「시계열 이상 탐지」(2026-11-18 \~ 11-27)의 칸:
 
 | 칸 | 논문 | 왜 이 자리 |
 |---|---|---|
@@ -293,6 +306,9 @@ Reverse Distillation(CVF)은 게재판이고 SimpleNet 은 arXiv v2, EfficientAD
 | **Revisiting Time Series Outlier Detection: Definitions and Benchmarks** (Lai 외) | NeurIPS 2021 Datasets and Benchmarks | Anomaly Transformer 노트 6절 — NeurIPS-TS 와 이상 갈래 다섯(점-전역 · 점-맥락 · 패턴-모양 · 계절 · 추세)의 정의 | 아직 |
 | **Precision and Recall for Time Series** (Tatbul 외) | NeurIPS 2018 | Wu · Keogh 노트 4 · 15절 — 원문이 채점 함수의 문제와 「일찍 잡으면 더 주는 채점은 거의 아무도 쓰지 않는다(almost no one uses this)」 의 출처로 든 편, 구간 단위 정밀도 · 재현율의 정의 | 아직 |
 | **MERLIN** — Parameter-Free Discovery of Arbitrary Length Anomalies in Massive Time Series Archives (Nakamura 외) | ICDM 2020 | Wu · Keogh 노트 4 · 15절 — 「NASA 의 어려운 10% 도 수십 년 된 단순한 생각으로 풀린다」 의 근거로 든 Discord 계열 방법 | 아직 |
+| **Improved Disk-Drive Failure Warnings** (Hughes · Murray · Kreutz-Delgado · Elkan) | IEEE Transactions on Reliability 2002 | Pinheiro 노트 3 · 14절 — 원문이 옮긴 「거짓 양성률 0.2% 쯤에 예측률 30% 까지」(3,744 대)의 출처. 그 노트 셈 3 의 재할당 규칙(재현율 39.9% 에 경보 8.2%)과 같은 축에서 맞댄다 | 아직 — 2026-11-30 에 후보로 골랐다 |
+| **Machine Learning Methods for Predicting Failures in Hard Drives: A Multiple-Instance Application** (Murray · Hughes · Kreutz-Delgado) | JMLR 2005 | Pinheiro 노트 14절 — 같은 연구진의 기계 학습 편. 디스크 하나의 기록 여럿을 한 묶음으로 보는 다중 인스턴스 꼴 | 아직 — 2026-11-30 에 후보로 골랐다 |
+| **Disk Failures in the Real World: What Does an MTTF of 1,000,000 Hours Mean to You?** (Schroeder · Gibson) | FAST 2007 | Pinheiro 노트 14절 — 같은 학회의 다른 대규모 사용자 연구. 원문은 이 편이 초기 고장을 보지 못했다고 옮기고, Pinheiro 편의 그림 2 는 초기 고장을 보인다 | 아직 — 2026-11-30 에 후보로 골랐다 |
 
 ---
 

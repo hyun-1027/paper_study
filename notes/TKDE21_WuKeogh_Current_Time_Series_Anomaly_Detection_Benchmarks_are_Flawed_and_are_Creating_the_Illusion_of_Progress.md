@@ -327,6 +327,8 @@ $$\lvert \mathrm{diff}(TS) \rvert > u \cdot \mathrm{movmean}(\lvert \mathrm{diff
 
 **큰 틀 「시계열 이상 탐지」 가 이 덧 칸으로 끝났다.** 다음 큰 틀은 아직 정하지 않았다.
 
+> 2026-11-30 에 다음 큰 틀로 디스크 고장 예측(Pinheiro 외 FAST 2007 → Botezatu 외 KDD 2016 → Xu 외 ATC 2018 → Lu 외 FAST 2020, 덧 Lyu 외 TOSEM 2021)을 골라 같은 날 첫 칸을 읽었다. 13절 둘의 「끝에서 몇 날 안이면 이상」 기준선은 그 편이 직접 재지 않았다. 그 편이 보인 것은 가까운 자리 둘이다: 고장 시각을 교체 시각으로 두고, 첫 SMART 신호 뒤 하루 반 안에 3.2 \~ 6.1% 가 교체로 기록된다(생존 곡선의 출발점을 픽셀로 읽음). 기준선 자체는 디스크마다 날짜가 붙은 공개 SMART 자료로 따로 잴 자리로 남는다.
+
 이 편이 남긴 물음에 닿는 편(큰 틀의 칸이 아니라 「나중에 볼 세부」):
 
 - Kim 외(AAAI 2022), 「Towards a Rigorous Evaluation of Time-Series Anomaly Detection」 — 점 보정과 무작위 바닥.
