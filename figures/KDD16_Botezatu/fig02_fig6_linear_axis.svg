@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="900" height="430" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold">원문 그림 6 을 같은 간격 눈금으로 다시 그리면</text>
+<text x="20" y="46" fill="#555">원문 그림 6 의 세로축은 값 이름(98 · 97 · 92 · 84 ...)을 같은 간격으로 늘어놓은 범주 축이다. 값은 점이 앉은 눈금 이름을 그대로 옮겼다</text>
+<line x1="80" y1="350.0" x2="700" y2="350.0" stroke="#ececec"/>
+<text x="72" y="354.0" text-anchor="end" fill="#555">60</text>
+<line x1="80" y1="315.0" x2="700" y2="315.0" stroke="#ececec"/>
+<text x="72" y="319.0" text-anchor="end" fill="#555">65</text>
+<line x1="80" y1="280.0" x2="700" y2="280.0" stroke="#ececec"/>
+<text x="72" y="284.0" text-anchor="end" fill="#555">70</text>
+<line x1="80" y1="245.0" x2="700" y2="245.0" stroke="#ececec"/>
+<text x="72" y="249.0" text-anchor="end" fill="#555">75</text>
+<line x1="80" y1="210.0" x2="700" y2="210.0" stroke="#ececec"/>
+<text x="72" y="214.0" text-anchor="end" fill="#555">80</text>
+<line x1="80" y1="175.0" x2="700" y2="175.0" stroke="#ececec"/>
+<text x="72" y="179.0" text-anchor="end" fill="#555">85</text>
+<line x1="80" y1="140.0" x2="700" y2="140.0" stroke="#ececec"/>
+<text x="72" y="144.0" text-anchor="end" fill="#555">90</text>
+<line x1="80" y1="105.0" x2="700" y2="105.0" stroke="#ececec"/>
+<text x="72" y="109.0" text-anchor="end" fill="#555">95</text>
+<line x1="80" y1="70.0" x2="700" y2="70.0" stroke="#ececec"/>
+<text x="72" y="74.0" text-anchor="end" fill="#555">100</text>
+<text x="99.4" y="370" text-anchor="middle" fill="#333">1</text>
+<text x="138.1" y="370" text-anchor="middle" fill="#333">3</text>
+<text x="273.8" y="370" text-anchor="middle" fill="#333">10</text>
+<text x="661.2" y="370" text-anchor="middle" fill="#333">30</text>
+<text x="390" y="392" text-anchor="middle" fill="#555">교체 며칠 전 스냅샷인가 (일)</text>
+<text x="22" y="210" transform="rotate(-90 22 210)" text-anchor="middle" fill="#555">교체로 맞힌 교체 디스크 몫 (%)</text>
+<polyline points="99.4,84.0 138.1,91.0 273.8,126.0 661.2,259.0" fill="none" stroke="#257de0" stroke-width="2"/>
+<circle cx="99.4" cy="84.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="138.1" cy="91.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="273.8" cy="126.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="661.2" cy="259.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline points="99.4,182.0 138.1,182.0 273.8,203.0 661.2,245.0" fill="none" stroke="#f47230" stroke-width="2"/>
+<rect x="94.9" y="177.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="133.6" y="177.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="269.2" y="198.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="656.8" y="240.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="99.4,140.0 138.1,154.0 273.8,196.0 661.2,245.0" fill="none" stroke="#00b894" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M99.4,134.0 L105.4,140.0 L99.4,146.0 L93.4,140.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M138.1,148.0 L144.1,154.0 L138.1,160.0 L132.1,154.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M273.8,190.0 L279.8,196.0 L273.8,202.0 L267.8,196.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M661.2,239.0 L667.2,245.0 L661.2,251.0 L655.2,245.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polyline points="99.4,217.0 138.1,231.0 273.8,280.0 661.2,315.0" fill="none" stroke="#f2a600" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M99.4,211.0 L105.4,222.0 L93.4,222.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M138.1,225.0 L144.1,236.0 L132.1,236.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M273.8,274.0 L279.8,285.0 L267.8,285.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M661.2,309.0 L667.2,320.0 L655.2,320.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<text x="673.2" y="249.0" fill="#222">HitA (표 3 모형) 75</text>
+<text x="673.2" y="264.0" fill="#222">SgtB (옮겨 배운 모형) 75</text>
+<text x="673.2" y="279.0" fill="#222">SgtA (표 3 모형) 73</text>
+<text x="673.2" y="319.0" fill="#222">HitB (옮겨 배운 모형) 65</text>
+<text x="80" y="416" fill="#555">원문은 이 그림에서 교체 디스크 쪽(재현율)만 보이고, 같은 스냅샷에서 건강한 디스크에 몇 번 경보가 났는지는 적지 않는다</text>
+</svg>
