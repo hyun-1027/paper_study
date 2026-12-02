@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="900" height="480" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold">표 3 · 4 의 비용을 「한 대도 고장이라 하지 않는다」 의 비용과 맞대면</text>
+<text x="20" y="46" fill="#555">내 셈 2. 비용 = 3 x 거짓 양성 + 1 x 놓친 고장(원문 4.3.1절). 한 대도 고르지 않으면 비용 = 고장 디스크 수</text>
+<text x="20" y="64" fill="#555">고장 수는 표 4 Random Guess 비용으로 건강 수를 거꾸로 세고 4.1절의 「10,000 : 3」 으로 나눈 값(가정). 세로축은 로그</text>
+<line x1="90" y1="390.0" x2="860" y2="390.0" stroke="#ececec"/>
+<text x="82" y="394.0" text-anchor="end" fill="#555">100</text>
+<line x1="90" y1="350.8" x2="860" y2="350.8" stroke="#ececec"/>
+<text x="82" y="354.8" text-anchor="end" fill="#555">200</text>
+<line x1="90" y1="298.9" x2="860" y2="298.9" stroke="#ececec"/>
+<text x="82" y="302.9" text-anchor="end" fill="#555">500</text>
+<line x1="90" y1="259.6" x2="860" y2="259.6" stroke="#ececec"/>
+<text x="82" y="263.6" text-anchor="end" fill="#555">1,000</text>
+<line x1="90" y1="220.4" x2="860" y2="220.4" stroke="#ececec"/>
+<text x="82" y="224.4" text-anchor="end" fill="#555">2,000</text>
+<line x1="90" y1="168.5" x2="860" y2="168.5" stroke="#ececec"/>
+<text x="82" y="172.5" text-anchor="end" fill="#555">5,000</text>
+<line x1="90" y1="129.2" x2="860" y2="129.2" stroke="#ececec"/>
+<text x="82" y="133.2" text-anchor="end" fill="#555">10,000</text>
+<line x1="90" y1="90.0" x2="860" y2="90.0" stroke="#ececec"/>
+<text x="82" y="94.0" text-anchor="end" fill="#555">20,000</text>
+<text x="24" y="240" transform="rotate(-90 24 240)" text-anchor="middle" fill="#555">시험 비용</text>
+<rect x="115.7" y="207.6" width="34.2" height="182.4" fill="#257de0"/>
+<text x="132.8" y="203.6" text-anchor="middle" font-size="10" fill="#222">2,508</text>
+<rect x="153.9" y="194.5" width="34.2" height="195.5" fill="#f47230"/>
+<text x="171.0" y="190.5" text-anchor="middle" font-size="10" fill="#222">3,157</text>
+<rect x="192.1" y="199.2" width="34.2" height="190.8" fill="#00b894"/>
+<text x="209.2" y="195.2" text-anchor="middle" font-size="10" fill="#222">2,907</text>
+<rect x="230.3" y="199.1" width="34.2" height="190.9" fill="#f2a600"/>
+<text x="247.4" y="195.1" text-anchor="middle" font-size="10" fill="#222">2,910</text>
+<rect x="268.6" y="132.5" width="34.2" height="257.5" fill="#8e44ad"/>
+<text x="285.7" y="128.5" text-anchor="middle" font-size="10" fill="#222">9,442</text>
+<line x1="109.7" y1="329.8" x2="308.8" y2="329.8" stroke="#111" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="312.8" y="333.8" font-size="11" fill="#111">290</text>
+<text x="218.3" y="410" text-anchor="middle" fill="#333">Dataset 1 (건강 965,227 대로 셈)</text>
+<rect x="372.3" y="341.9" width="34.2" height="48.1" fill="#257de0"/>
+<text x="389.4" y="337.9" text-anchor="middle" font-size="10" fill="#222">234</text>
+<rect x="410.6" y="248.8" width="34.2" height="141.2" fill="#f47230"/>
+<text x="427.7" y="244.8" text-anchor="middle" font-size="10" fill="#222">1,211</text>
+<rect x="448.8" y="336.3" width="34.2" height="53.7" fill="#00b894"/>
+<text x="465.9" y="332.3" text-anchor="middle" font-size="10" fill="#222">258</text>
+<rect x="487.0" y="278.5" width="34.2" height="111.5" fill="#f2a600"/>
+<text x="504.1" y="274.5" text-anchor="middle" font-size="10" fill="#222">717</text>
+<rect x="525.2" y="143.2" width="34.2" height="246.8" fill="#8e44ad"/>
+<text x="542.3" y="139.2" text-anchor="middle" font-size="10" fill="#222">7,812</text>
+<line x1="366.3" y1="343.0" x2="565.4" y2="343.0" stroke="#111" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="569.4" y="347.0" font-size="11" fill="#111">229</text>
+<text x="475.0" y="410" text-anchor="middle" fill="#333">Dataset 2 (건강 764,365 대로 셈)</text>
+<rect x="629.0" y="275.2" width="34.2" height="114.8" fill="#257de0"/>
+<text x="646.1" y="271.2" text-anchor="middle" font-size="10" fill="#222">760</text>
+<rect x="667.2" y="230.4" width="34.2" height="159.6" fill="#f47230"/>
+<text x="684.3" y="226.4" text-anchor="middle" font-size="10" fill="#222">1,675</text>
+<rect x="705.4" y="272.8" width="34.2" height="117.2" fill="#00b894"/>
+<text x="722.6" y="268.8" text-anchor="middle" font-size="10" fill="#222">792</text>
+<rect x="743.7" y="247.7" width="34.2" height="142.3" fill="#f2a600"/>
+<text x="760.8" y="243.7" text-anchor="middle" font-size="10" fill="#222">1,234</text>
+<rect x="781.9" y="140.2" width="34.2" height="249.8" fill="#8e44ad"/>
+<text x="799.0" y="136.2" text-anchor="middle" font-size="10" fill="#222">8,239</text>
+<line x1="623.0" y1="329.8" x2="822.1" y2="329.8" stroke="#111" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="826.1" y="333.8" font-size="11" fill="#111">289</text>
+<text x="731.7" y="410" text-anchor="middle" fill="#333">Dataset 3 (건강 964,523 대로 셈)</text>
+<rect x="60" y="428" width="12" height="12" fill="#257de0"/>
+<text x="78" y="438" fill="#222">CDEF (비용 순위)</text>
+<rect x="210" y="428" width="12" height="12" fill="#f47230"/>
+<text x="228" y="438" fill="#222">Random Forest</text>
+<rect x="360" y="428" width="12" height="12" fill="#00b894"/>
+<text x="378" y="438" fill="#222">SVM</text>
+<rect x="510" y="428" width="12" height="12" fill="#f2a600"/>
+<text x="528" y="438" fill="#222">무게 준 분류</text>
+<rect x="660" y="428" width="12" height="12" fill="#8e44ad"/>
+<text x="678" y="438" fill="#222">분류 + SMOTE</text>
+<line x1="60" y1="460" x2="90" y2="460" stroke="#111" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="98" y="464" fill="#222">점선 = 한 대도 고장이라 하지 않을 때의 비용(고장 디스크 수 추정)</text>
+</svg>
