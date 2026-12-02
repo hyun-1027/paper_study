@@ -442,6 +442,8 @@ SgtA 와 건강 쪽은 아래 끝과 원문 Sd 가 같은 자릿수다. **HitA �
 ## 14. 남는 질문
 
 - **시간으로 자르면 얼마나 내려가나.** 이 편은 무작위 분할만 낸다. 다음 칸 Xu 외(ATC 2018)가 무작위 분할과 시간 분할의 차이를 다룬다.
+
+  > 2026-12-02 Xu 외를 읽고: 그 편 그림 7 에서 같은 모형의 FPR 0.1% TPR 이 교차 검증 0.765 \~ 0.965, 시간 분할 0.282 \~ 0.444 로 1.72 \~ 3.42 배다(픽셀 읽기, 그 노트 셈 9). 다만 자료(Azure)와 라벨(교체가 아니라 멈추기 전의 디스크 오류)과 모형이 이 편과 달라, 이 배수로 이 편의 0.98 을 옮겨 셀 수는 없다. Backblaze 자료로 시간 분할을 직접 재는 일은 남는다.
 - **표 3 은 정말 균형 시험 집합인가.** 셈 5 는 네 값이 한 혼동 행렬에서 왔다는 가정 위에 있다. 공개 자료라 같은 모델 · 같은 기간으로 시험 집합을 줄이지 않고 다시 재면 갈린다.
 - **표 1 의 원 자료 열은 무엇을 센 것인가.** 디스크 수가 아니다(셈 1). 원 자료 건강 / 정리 뒤 건강이 13.9 \~ 16.4 배로 모델마다 비슷하다.
 - **그림 4 는 어느 디스크 집합인가.** 막대 수가 표 2 의 몫으로 기대한 수의 0.28 \~ 0.55 배다(셈 3).
@@ -453,6 +455,8 @@ SgtA 와 건강 쪽은 아래 끝과 원문 Sd 가 같은 자릿수다. **HitA �
 ## 15. 다음에 읽을 것
 
 **큰 틀 「디스크 고장 예측」 의 셋째 칸 Xu 외**(「Improving Service Availability of Cloud Systems by Predicting Disk Error」, USENIX ATC 2018). 이 편이 무작위 분할 하나로 잰 자리를 받아, 무작위로 나눈 시험과 시간으로 나눈 시험이 얼마나 다른지, 경보 몫을 고정한 탐지율을 본다.
+
+> 2026-12-02 에 읽었다. 무작위 분할과 시간 분할을 같은 모형으로 맞대고(그림 7), 경보 몫(FPR)을 0.1% 로 묶은 탐지율을 낸다. 정밀도는 내지 않는다. 다음 칸은 Lu 외(FAST 2020)다.
 
 큰 틀의 칸이 아니라 「나중에 볼 세부」 로 둘 것:
 
@@ -466,7 +470,7 @@ SgtA 와 건강 쪽은 아래 끝과 원문 Sd 가 같은 자릿수다. **HitA �
 
 - Botezatu, M. M., Giurgiu, I., Bogojeska, J., Wiesmann, D. (2016). Predicting Disk Replacement towards Reliable Data Centers. KDD '16. DOI 10.1145/2939672.2939699. — 2026-12-01 에 KDD 누리집 PDF 로 읽었다.
 - Pinheiro, E., Weber, W.-D., Barroso, L. A. (2007). Failure Trends in a Large Disk Drive Population. FAST '07, 17-29. — 2026-11-30 에 읽었다(원문 참고 문헌 17).
-- Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC. — **읽지 않았다.** 큰 틀의 셋째 칸.
+- Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC. — 2026-12-02 에 읽었다(노트 `ATC18_Xu_...`). 큰 틀의 셋째 칸.
 - Lu, S. 외 (2020). Making Disk Failure Predictions SMARTer! FAST. — **읽지 않았다.** 큰 틀의 넷째 칸.
 - Johnson, R. & Zhang, T. (2014). Learning Nonlinear Functions Using Regularized Greedy Forest. IEEE TPAMI 36(5), 942-954. — **읽지 않았다.** 원문 참고 문헌 14.
 - Brodersen, K. H., Gallusser, F., Koehler, J., Remy, N., Scott, S. L. (2015). Inferring Causal Impact Using Bayesian Structural Time-Series Models. Annals of Applied Statistics 9, 247-274. — **읽지 않았다.** 원문 참고 문헌 7.

@@ -338,6 +338,8 @@ $q$ = 고장 디스크 가운데 그 신호를 가진 몫(그림 14), $p$ = 전�
 
   > 2026-12-01 Botezatu 외를 읽고: 그 편은 경보 몫을 정해 재지 않는다. 표 3 은 건강한 디스크를 줄여 두 부류를 맞춘 시험 집합에서 잰 값으로 읽히고(네 값으로 거꾸로 센 건강 / 교체 비가 Hitachi 2.62 \~ 3.49, 실제 비는 40), 건강한 디스크 경보 몫은 Seagate 2% · Hitachi 5% 다. 같은 경보 몫을 실제 교체 몫(2.51% · 2.43%)에 옮기면 정밀도가 0.56 · 0.28 이다. 경보 몫 0.1% 에서의 재현율은 그 편으로도 알 수 없다(그 노트 셈 5 · 6).
 - **무작위로 나눈 시험과 시간으로 나눈 시험이 얼마나 다른가.** 이 편은 모형을 내지 않아 답이 없다. 셋째 칸 Xu 외(ATC 2018)가 다룬다.
+
+  > 2026-12-02 Xu 외를 읽고: 같은 모형의 FPR 0.1% TPR 이 교차 검증 0.765 \~ 0.965, 시간 분할 0.282 \~ 0.444 로 1.72 \~ 3.42 배다(Azure 자료, 디스크 오류 라벨, 그 노트 셈 9). 그 편은 SMART 밖 신호(운영 체제 사건)도 더했고, 더한 몫은 TPR 1.9 \~ 3.6 점이다(그 노트 셈 7).
 - **SMART 밖 신호를 더하면 신호 없는 고장 36% 가 얼마나 주나.** 원문이 앞으로 할 일로 적은 자리다. 넷째 칸 Lu 외(FAST 2020)가 성능 지표와 자리 정보를 더한다.
 - **탐색 오류가 고장 디스크에서 덜 나오는 까닭은.** 셈 3 의 0.17 이 제조사 섞임에서 오는지 보려면 제조사별 표가 필요하다. Backblaze 공개 자료는 모델 이름이 있어 직접 셀 수 있다.
 - **생존 곡선의 출발점(셈 7)은 수집 간격 때문인가.** 몇 분마다 모으는 기록에서 첫 신호와 교체가 하루 반 안에 오는 디스크가 3.2 \~ 6.1% 다. 하루 한 번 기록하는 자료(Backblaze)에서는 같은 몫이 「같은 날」 로 나올 것이다.
@@ -363,7 +365,7 @@ $q$ = 고장 디스크 가운데 그 신호를 가진 몫(그림 14), $p$ = 전�
 
 - Pinheiro, E., Weber, W.-D., Barroso, L. A. (2007). Failure Trends in a Large Disk Drive Population. FAST '07, 17-29. — 2026-11-30 에 USENIX 발표집 판으로 읽고 Google 사본과 대조했다.
 - Botezatu, M. M., Giurgiu, I., Bogojeska, J., Wiesmann, D. (2016). Predicting Disk Replacement towards Reliable Data Centers. KDD. — 2026-12-01 에 읽었다(노트 `KDD16_Botezatu_...`). 큰 틀의 둘째 칸.
-- Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC. — **읽지 않았다.** 큰 틀의 셋째 칸.
+- Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC. — 2026-12-02 에 읽었다(노트 `ATC18_Xu_...`). 큰 틀의 셋째 칸.
 - Lu, S. 외 (2020). Making Disk Failure Predictions SMARTer! FAST. — **읽지 않았다.** 큰 틀의 넷째 칸.
 - Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — **읽지 않았다.** 큰 틀의 덧 칸.
 - Hughes, G. F., Murray, J. F., Kreutz-Delgado, K., Elkan, C. (2002). Improved Disk-Drive Failure Warnings. IEEE Transactions on Reliability 51(3), 350-357. — **읽지 않았다.** 원문 참고 문헌 11.
