@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold">그림 9 의 FPR 을 그대로 두고 건강 : 고장 을 자료 전체 어림으로 바꾸면</text>
+<text x="20" y="46" fill="#555">내 셈 8. 정밀도 = 재현율 / (재현율 + FPR x 382). 회색 = 그림 8 의 정밀도, 색 = 바꾼 뒤, 옅은 막대 끝 = FPR 을 반올림 아래 끝으로 둔 값</text>
+<text x="20" y="64" fill="#555">SPL 의 CNN-LSTM 도 0.95 에서 0.33 (FPR 0.45% 로 두면 0.36) 이 된다</text>
+<line x1="150.0" y1="90" x2="150.0" y2="400" stroke="#ececec"/>
+<text x="150.0" y="418" text-anchor="middle" fill="#555">0.0</text>
+<line x1="292.0" y1="90" x2="292.0" y2="400" stroke="#ececec"/>
+<text x="292.0" y="418" text-anchor="middle" fill="#555">0.2</text>
+<line x1="434.0" y1="90" x2="434.0" y2="400" stroke="#ececec"/>
+<text x="434.0" y="418" text-anchor="middle" fill="#555">0.4</text>
+<line x1="576.0" y1="90" x2="576.0" y2="400" stroke="#ececec"/>
+<text x="576.0" y="418" text-anchor="middle" fill="#555">0.6</text>
+<line x1="718.0" y1="90" x2="718.0" y2="400" stroke="#ececec"/>
+<text x="718.0" y="418" text-anchor="middle" fill="#555">0.8</text>
+<line x1="860.0" y1="90" x2="860.0" y2="400" stroke="#ececec"/>
+<text x="860.0" y="418" text-anchor="middle" fill="#555">1.0</text>
+<text x="140" y="104.3" text-anchor="end" font-size="11" fill="#222">S · Bayes</text>
+<rect x="150" y="94.3" width="269.8" height="5" fill="#c8c8c8"/>
+<rect x="150" y="100.3" width="4.3" height="5" fill="#8e44ad" opacity="0.3"/>
+<rect x="150" y="100.3" width="4.3" height="5" fill="#8e44ad"/>
+<text x="424.8" y="101.3" font-size="10" fill="#555">0.38 -> 0.006</text>
+<text x="140" y="125.0" text-anchor="end" font-size="11" fill="#222">S · RF</text>
+<rect x="150" y="115.0" width="433.1" height="5" fill="#c8c8c8"/>
+<rect x="150" y="121.0" width="26.3" height="5" fill="#00b894" opacity="0.3"/>
+<rect x="150" y="121.0" width="25.6" height="5" fill="#00b894"/>
+<text x="588.1" y="122.0" font-size="10" fill="#555">0.61 -> 0.036</text>
+<text x="140" y="145.7" text-anchor="end" font-size="11" fill="#222">S · GBDT</text>
+<rect x="150" y="135.7" width="369.2" height="5" fill="#c8c8c8"/>
+<rect x="150" y="141.7" width="22.7" height="5" fill="#7f8c8d" opacity="0.3"/>
+<rect x="150" y="141.7" width="22.7" height="5" fill="#7f8c8d"/>
+<text x="524.2" y="142.7" font-size="10" fill="#555">0.52 -> 0.032</text>
+<text x="140" y="166.3" text-anchor="end" font-size="11" fill="#222">S · LSTM</text>
+<rect x="150" y="156.3" width="383.4" height="5" fill="#c8c8c8"/>
+<rect x="150" y="162.3" width="12.1" height="5" fill="#1f3a93" opacity="0.3"/>
+<rect x="150" y="162.3" width="12.1" height="5" fill="#1f3a93"/>
+<text x="538.4" y="163.3" font-size="10" fill="#555">0.54 -> 0.017</text>
+<text x="140" y="187.0" text-anchor="end" font-size="11" fill="#222">S · CNN-LSTM</text>
+<rect x="150" y="177.0" width="404.7" height="5" fill="#c8c8c8"/>
+<rect x="150" y="183.0" width="27.0" height="5" fill="#d62d2d" opacity="0.3"/>
+<rect x="150" y="183.0" width="27.0" height="5" fill="#d62d2d"/>
+<text x="559.7" y="184.0" font-size="10" fill="#555">0.57 -> 0.038</text>
+<text x="140" y="207.7" text-anchor="end" font-size="11" fill="#222">SL · Bayes</text>
+<rect x="150" y="197.7" width="376.3" height="5" fill="#c8c8c8"/>
+<rect x="150" y="203.7" width="7.8" height="5" fill="#8e44ad" opacity="0.3"/>
+<rect x="150" y="203.7" width="7.8" height="5" fill="#8e44ad"/>
+<text x="531.3" y="204.7" font-size="10" fill="#555">0.53 -> 0.011</text>
+<text x="140" y="228.3" text-anchor="end" font-size="11" fill="#222">SL · RF</text>
+<rect x="150" y="218.3" width="433.1" height="5" fill="#c8c8c8"/>
+<rect x="150" y="224.3" width="32.7" height="5" fill="#00b894" opacity="0.3"/>
+<rect x="150" y="224.3" width="31.9" height="5" fill="#00b894"/>
+<text x="588.1" y="225.3" font-size="10" fill="#555">0.61 -> 0.045</text>
+<text x="140" y="249.0" text-anchor="end" font-size="11" fill="#222">SL · GBDT</text>
+<rect x="150" y="239.0" width="404.7" height="5" fill="#c8c8c8"/>
+<rect x="150" y="245.0" width="28.4" height="5" fill="#7f8c8d" opacity="0.3"/>
+<rect x="150" y="245.0" width="27.7" height="5" fill="#7f8c8d"/>
+<text x="559.7" y="246.0" font-size="10" fill="#555">0.57 -> 0.039</text>
+<text x="140" y="269.7" text-anchor="end" font-size="11" fill="#222">SL · LSTM</text>
+<rect x="150" y="259.7" width="411.8" height="5" fill="#c8c8c8"/>
+<rect x="150" y="265.7" width="14.2" height="5" fill="#1f3a93" opacity="0.3"/>
+<rect x="150" y="265.7" width="14.2" height="5" fill="#1f3a93"/>
+<text x="566.8" y="266.7" font-size="10" fill="#555">0.58 -> 0.020</text>
+<text x="140" y="290.3" text-anchor="end" font-size="11" fill="#222">SL · CNN-LSTM</text>
+<rect x="150" y="280.3" width="511.2" height="5" fill="#c8c8c8"/>
+<rect x="150" y="286.3" width="41.9" height="5" fill="#d62d2d" opacity="0.3"/>
+<rect x="150" y="286.3" width="41.2" height="5" fill="#d62d2d"/>
+<text x="666.2" y="287.3" font-size="10" fill="#555">0.72 -> 0.058</text>
+<text x="140" y="311.0" text-anchor="end" font-size="11" fill="#222">SPL · Bayes</text>
+<rect x="150" y="301.0" width="269.8" height="5" fill="#c8c8c8"/>
+<rect x="150" y="307.0" width="12.8" height="5" fill="#8e44ad" opacity="0.3"/>
+<rect x="150" y="307.0" width="12.8" height="5" fill="#8e44ad"/>
+<text x="424.8" y="308.0" font-size="10" fill="#555">0.38 -> 0.018</text>
+<text x="140" y="331.7" text-anchor="end" font-size="11" fill="#222">SPL · RF</text>
+<rect x="150" y="321.7" width="468.6" height="5" fill="#c8c8c8"/>
+<rect x="150" y="327.7" width="56.8" height="5" fill="#00b894" opacity="0.3"/>
+<rect x="150" y="327.7" width="56.1" height="5" fill="#00b894"/>
+<text x="623.6" y="328.7" font-size="10" fill="#555">0.66 -> 0.079</text>
+<text x="140" y="352.3" text-anchor="end" font-size="11" fill="#222">SPL · GBDT</text>
+<rect x="150" y="342.3" width="475.7" height="5" fill="#c8c8c8"/>
+<rect x="150" y="348.3" width="58.2" height="5" fill="#7f8c8d" opacity="0.3"/>
+<rect x="150" y="348.3" width="56.8" height="5" fill="#7f8c8d"/>
+<text x="630.7" y="349.3" font-size="10" fill="#555">0.67 -> 0.080</text>
+<text x="140" y="373.0" text-anchor="end" font-size="11" fill="#222">SPL · LSTM</text>
+<rect x="150" y="363.0" width="461.5" height="5" fill="#c8c8c8"/>
+<rect x="150" y="369.0" width="53.2" height="5" fill="#1f3a93" opacity="0.3"/>
+<rect x="150" y="369.0" width="52.5" height="5" fill="#1f3a93"/>
+<text x="616.5" y="370.0" font-size="10" fill="#555">0.65 -> 0.074</text>
+<text x="140" y="393.7" text-anchor="end" font-size="11" fill="#222">SPL · CNN-LSTM</text>
+<rect x="150" y="383.7" width="674.5" height="5" fill="#c8c8c8"/>
+<rect x="150" y="389.7" width="252.0" height="5" fill="#d62d2d" opacity="0.3"/>
+<rect x="150" y="389.7" width="235.7" height="5" fill="#d62d2d"/>
+<text x="829.5" y="390.7" font-size="10" fill="#555">0.95 -> 0.332</text>
+<text x="505" y="438" text-anchor="middle" fill="#555">정밀도</text>
+</svg>
