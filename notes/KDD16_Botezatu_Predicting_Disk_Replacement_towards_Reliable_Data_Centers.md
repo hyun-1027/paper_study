@@ -450,6 +450,8 @@ SgtA 와 건강 쪽은 아래 끝과 원문 Sd 가 같은 자릿수다. **HitA �
 - **교체의 몇 몫이 운영자의 SMART 판단인가.** Backblaze 자료에는 교체 까닭이 없다. 이 몫이 크면 SMART 로 교체를 맞히는 성능은 운영 규칙을 따라 올라간다.
 - **SMART 밖 신호를 더하면.** 넷째 칸 Lu 외(FAST 2020)가 성능 지표와 자리 정보를 더한다.
 
+  > 2026-12-03 Lu 외를 읽고: 그 편 그림 8 에서 CNN-LSTM MCC 가 S 0.54 에서 SPL 0.95 로 오른다(무작위 5 겹 교차 검증). 다만 그 편도 시험 집합의 건강 / 고장을 적지 않고, 이 노트 셈 5 와 같은 셈으로 거꾸로 세면 3.5 \~ 21.5 다(그 편 자료 전체 어림 382). 이 편 표 3 의 「균형 시험 집합」 과 같은 빈칸이 그 편에도 있다(그 노트 셈 5 · 6 · 8).
+
 ---
 
 ## 15. 다음에 읽을 것
@@ -471,7 +473,7 @@ SgtA 와 건강 쪽은 아래 끝과 원문 Sd 가 같은 자릿수다. **HitA �
 - Botezatu, M. M., Giurgiu, I., Bogojeska, J., Wiesmann, D. (2016). Predicting Disk Replacement towards Reliable Data Centers. KDD '16. DOI 10.1145/2939672.2939699. — 2026-12-01 에 KDD 누리집 PDF 로 읽었다.
 - Pinheiro, E., Weber, W.-D., Barroso, L. A. (2007). Failure Trends in a Large Disk Drive Population. FAST '07, 17-29. — 2026-11-30 에 읽었다(원문 참고 문헌 17).
 - Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC. — 2026-12-02 에 읽었다(노트 `ATC18_Xu_...`). 큰 틀의 셋째 칸.
-- Lu, S. 외 (2020). Making Disk Failure Predictions SMARTer! FAST. — **읽지 않았다.** 큰 틀의 넷째 칸.
+- Lu, S. 외 (2020). Making Disk Failure Predictions SMARTer! FAST. — 2026-12-03 에 읽었다(노트 `FAST20_Lu_...`). 큰 틀의 넷째 칸.
 - Johnson, R. & Zhang, T. (2014). Learning Nonlinear Functions Using Regularized Greedy Forest. IEEE TPAMI 36(5), 942-954. — **읽지 않았다.** 원문 참고 문헌 14.
 - Brodersen, K. H., Gallusser, F., Koehler, J., Remy, N., Scott, S. L. (2015). Inferring Causal Impact Using Bayesian Structural Time-Series Models. Annals of Applied Statistics 9, 247-274. — **읽지 않았다.** 원문 참고 문헌 7.
 - Hamerly, G. & Elkan, C. (2001). Bayesian Approaches to Failure Prediction for Disk Drives. ICML, 202-209. — **읽지 않았다.** 원문 참고 문헌 11.
