@@ -401,6 +401,8 @@ $$
   > 2026-12-03 Lu 외를 읽고: 그 편은 특징 하나(ReadSuccessThroughput)의 「예측 값과 실제 값의 MSE」 미분이 10 일 뒤로 오른다며 10 일을 고르고, SPL 무리에서 지평 2 · 5 · 10 · 15 일의 MCC 를 다시 잰다(CNN-LSTM 0.958 · 0.952 · 0.945 · 0.898, 벡터 읽기, 그 노트 셈 10). TPR 이 아니라 MCC 이고 평가가 무작위 5 겹 교차 검증이라, 이 편의 시간 분할 TPR 과 맞댈 숫자는 그 편에 없다.
 - **시스템 신호가 라벨 사건보다 앞서는가.** VMFrozen 같은 신호가 라벨을 만든 서비스 문제의 기록과 같은 사건이면, 시스템 신호의 몫은 미리 아는 몫이 아니다. 신호 시각과 라벨 시각을 맞대야 한다.
 - **교차 검증 대 시간 분할의 차가 자료마다 얼마인가.** 덧 칸 Lyu 외(ACM TOSEM 2021)가 분할 방식 자체를 여러 AIOps 자료에서 잰다.
+
+  > 2026-12-04 Lyu 외를 읽고: 그 편은 Google 작업 실패 · Backblaze 섹터 오류 두 자료에서 같은 RF 의 70 / 30 AUC 가 무작위 0.978 · 0.991, 시간 0.942 · 0.901 이다(그림 4 벡터 읽기, 그 노트 셈 8). AUC 차라 이 편의 TPR 배수(1.72 \~ 3.42)와 맞댈 수 없고, Backblaze 의 F1 차에는 두 기간의 양성 몫 차이가 섞인다(시간 70 / 30 은 양성 몫만 바꿔도 셈이 닫힌다, 그 노트 셈 3). 그 편 표 1 은 이 편을 「Over-sampling (SMOTE) · 재학습 모형 · 시간 분할」 로 적는데, SMOTE 는 이 편 RQ3 의 비교 상대 하나다.
 - **Backblaze 자료에서 FPR 0.1% 의 TPR 은 얼마인가.** SMART 만 있는 공개 자료라 시스템 신호 몫은 잴 수 없고, 이 편의 S(18.8 \~ 34.0%) 쪽과 맞댈 수 있다.
 
 ---
@@ -410,6 +412,8 @@ $$
 **큰 틀 「디스크 고장 예측」 의 넷째 칸 Lu 외**(「Making Disk Failure Predictions SMARTer!」, FAST 2020). Pinheiro 편이 앞으로 할 일로 남긴 「SMART 밖 신호」 를 성능 지표와 자리 정보(랙 · 서버 안 위치)로 더한다. 이 편의 시스템 신호와 다른 꼴의 SMART 밖 신호다.
 
 > 2026-12-03 에 읽었다. 자리 정보는 「랙 · 서버 안 위치」 가 아니라 사이트 · 방 · 랙 · 서버 네 층의 표지이고, 원문은 물리 거리를 담지 않는다고 적는다. 서버 수준 성능 지표 18 개(페이지 입출력 · TCP 세그먼트 · CPU 커널 시간 등)는 운영 체제 쪽 신호라는 점에서 이 편의 시스템 신호와 같은 층이지만, 오류 사건 수가 아니라 처리량 · 연결 수 같은 계수다. 다음 칸은 덧 칸 Lyu 외(ACM TOSEM 2021)다.
+
+> 2026-12-04 에 덧 칸 Lyu 외를 읽어(노트 `TOSEM21_Lyu_...`) 큰 틀이 끝났다. 분할 방식을 변인으로 잰 편이고, 이 편이 그 편 표 1 의 시간 분할 · 재학습 쪽 예로 들어간다.
 
 큰 틀의 칸이 아니라 「나중에 볼 세부」 로 둘 것:
 
@@ -425,7 +429,7 @@ $$
 - Botezatu, M. M., Giurgiu, I., Bogojeska, J., Wiesmann, D. (2016). Predicting Disk Replacement towards Reliable Data Centers. KDD '16. — 2026-12-01 에 읽었다(원문 참고 문헌 9).
 - Pinheiro, E., Weber, W.-D., Barroso, L. A. (2007). Failure Trends in a Large Disk Drive Population. FAST '07. — 2026-11-30 에 읽었다(원문 참고 문헌 31).
 - Lu, S. 외 (2020). Making Disk Failure Predictions SMARTer! FAST. — 2026-12-03 에 읽었다(노트 `FAST20_Lu_...`). 큰 틀의 넷째 칸.
-- Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — **읽지 않았다.** 큰 틀의 덧 칸.
+- Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — 2026-12-04 에 읽었다(노트 `TOSEM21_Lyu_...`). 큰 틀의 덧 칸.
 - Friedman, J. H. (2001). Greedy Function Approximation: A Gradient Boosting Machine. Annals of Statistics 29, 1189-1232. — **읽지 않았다.** FastTree 의 원리(원문 참고 문헌 14, 원문은 연도를 2000 으로 적는다).
 - Liu, T.-Y. (2009). Learning to Rank for Information Retrieval. Foundations and Trends in Information Retrieval 3(3), 225-331. — **읽지 않았다.** 원문 참고 문헌 24.
 - Mahdisoltani, F., Stefanovici, I., Schroeder, B. (2017). Proactive Error Prediction to Improve Storage System Reliability. USENIX ATC '17, 391-402. — **읽지 않았다.** 원문 참고 문헌 26.

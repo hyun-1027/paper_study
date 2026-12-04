@@ -409,6 +409,8 @@ SPL 의 CNN-LSTM 은 FPR 을 반올림 아래 끝 0.45% 로 두어도 0.355, MCC
 ## 14. 남는 질문
 
 - **시간으로 나눠도 성능 지표 몫이 남는가.** 이 편은 무작위 5 겹만 쓴다. Xu 편 그림 7 의 배수(1.72 \~ 3.42)만큼 내려가는지, 성능 지표가 시간에 따라 흔들리는 특징인지를 알려면 시간 분할의 SPL 값이 필요하다. 덧 칸 Lyu 외(ACM TOSEM 2021)가 분할 방식 자체를 잰다.
+
+  > 2026-12-04 Lyu 외를 읽고: 그 편은 분할 방식을 Google 작업 실패 · Backblaze 섹터 오류에서 재지만 SMART 밖 신호는 쓰지 않아, 이 편의 SPL 몫이 시간 분할에서 남는지는 그 편에도 답이 없다. 그 편이 준 것은 둘이다. 무작위 70 / 30 대 시간 70 / 30 의 AUC 차가 0.036 \~ 0.118(자료 둘 x 모형 둘, 그 노트 셈 8)이고, 기간마다 자연 양성 몫이 달라 F1 · MCC 의 차에 양성 몫의 변화가 섞인다(그 노트 셈 3). 이 편은 그 편 표 1 에 없다.
 - **GBDT 에 SMART 를 더하면 왜 0.94 → 0.72 로 떨어지나.** 같은 GBDT 에서 P 와 SP 의 차가 무리 비교 가운데 가장 크다. 정규화(빈 값 0, 전체 관측의 최솟값 · 최댓값)와 SMART 28 개 가운데 J 가 0.1 아래인 14 개가 섞인 몫인지 원문으로는 가를 수 없다.
 - **같은 무리에서 모형마다 시험 비가 다른 까닭.** 시퀀스 모형(LSTM · CNN-LSTM)과 표 모형이 다른 표본을 쓰는지(입력 길이를 채우지 못한 디스크를 빼는지) 원문에 없다. 공개한다는 자료 주소가 열리면 확인할 수 있다.
 - **SMART 가 바뀌지 않은 고장 디스크는 몇 % 인가.** 그림 1 · 3 은 예 하나씩이다. Pinheiro 편의 36% 와 맞댈 몫이 이 자료에서 세어지지 않았다.
@@ -418,6 +420,8 @@ SPL 의 CNN-LSTM 은 FPR 을 반올림 아래 끝 0.45% 로 두어도 0.355, MCC
 ## 15. 다음에 읽을 것
 
 **큰 틀 「디스크 고장 예측」 의 덧 칸 Lyu 외**(「An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions」, ACM TOSEM 2021). 넷째 칸까지 세 편(Botezatu · Xu · Lu)이 각각 무작위 분할 · 교차 검증 대 시간 분할 · 무작위 5 겹으로 쟀다. 분할 방식이 성능을 얼마나 바꾸는지를 여러 AIOps 자료에서 잰 편이라, 앞 세 편의 숫자를 어느 분할로 읽어야 하는지 정한다.
+
+> 2026-12-04 에 읽었다(노트 `TOSEM21_Lyu_...`). 「여러 AIOps 자료」 는 공개 자료 둘(Google 클러스터 · Backblaze)이다. 앞 세 편의 숫자를 어느 분할로 읽을지가 한 줄로 정해지지는 않았다. 그 편은 시간 분할의 검증이 처음 보는 시험과 가깝다고 보이지만, 디스크 단위로 나눴는지 적지 않고 Backblaze 의 F1 차에 양성 몫 변화가 섞인다(그 노트 셈 3 · 4). 이 편으로 큰 틀이 끝났다.
 
 큰 틀의 칸이 아니라 「나중에 볼 세부」 로 둘 것:
 
@@ -434,7 +438,7 @@ SPL 의 CNN-LSTM 은 FPR 을 반올림 아래 끝 0.45% 로 두어도 0.355, MCC
 - Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC '18, 481-493. — 2026-12-02 에 읽었다(원문 참고 문헌 89).
 - Botezatu, M. M., Giurgiu, I., Bogojeska, J., Wiesmann, D. (2016). Predicting Disk Replacement towards Reliable Data Centers. KDD '16, 39-48. — 2026-12-01 에 읽었다(원문 참고 문헌 9).
 - Pinheiro, E., Weber, W.-D., Barroso, L. A. (2007). Failure Trends in a Large Disk Drive Population. FAST '07. — 2026-11-30 에 읽었다(원문 참고 문헌 65).
-- Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — **읽지 않았다.** 큰 틀의 덧 칸.
+- Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — 2026-12-04 에 읽었다(노트 `TOSEM21_Lyu_...`). 큰 틀의 덧 칸.
 - Youden, W. J. (1950). Index for Rating Diagnostic Tests. Cancer 3(1), 32-35. — **읽지 않았다.** J 지수의 원 출처. 원문은 원 출처 대신 Fluss 외(2005, 참고 문헌 27) · Schisterman 외(2005, 참고 문헌 74) · Bewick 외(2004, 참고 문헌 6)를 인용한다.
 - Matthews, B. W. (1975). Comparison of the Predicted and Observed Secondary Structure of T4 Phage Lysozyme. Biochimica et Biophysica Acta 405(2), 442-451. — **읽지 않았다.** MCC 의 원 출처. 원문은 Boughorbel 외(2017, 참고 문헌 10) 등을 인용한다.
 - Sainath, T. N., Vinyals, O., Senior, A., Sak, H. (2015). Convolutional, Long Short-Term Memory, Fully Connected Deep Neural Networks. ICASSP, 4580-4584. — **읽지 않았다.** CNN-LSTM 꼴의 출처(원문 참고 문헌 72).

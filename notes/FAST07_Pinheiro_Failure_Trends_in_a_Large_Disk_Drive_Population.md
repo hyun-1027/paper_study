@@ -369,7 +369,7 @@ $q$ = 고장 디스크 가운데 그 신호를 가진 몫(그림 14), $p$ = 전�
 - Botezatu, M. M., Giurgiu, I., Bogojeska, J., Wiesmann, D. (2016). Predicting Disk Replacement towards Reliable Data Centers. KDD. — 2026-12-01 에 읽었다(노트 `KDD16_Botezatu_...`). 큰 틀의 둘째 칸.
 - Xu, Y. 외 (2018). Improving Service Availability of Cloud Systems by Predicting Disk Error. USENIX ATC. — 2026-12-02 에 읽었다(노트 `ATC18_Xu_...`). 큰 틀의 셋째 칸.
 - Lu, S. 외 (2020). Making Disk Failure Predictions SMARTer! FAST. — 2026-12-03 에 읽었다(노트 `FAST20_Lu_...`). 큰 틀의 넷째 칸.
-- Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — **읽지 않았다.** 큰 틀의 덧 칸.
+- Lyu, Y. 외 (2021). An Empirical Study of the Impact of Data Splitting Decisions on the Performance of AIOps Solutions. ACM TOSEM. — 2026-12-04 에 읽었다(노트 `TOSEM21_Lyu_...`). 큰 틀의 덧 칸.
 - Hughes, G. F., Murray, J. F., Kreutz-Delgado, K., Elkan, C. (2002). Improved Disk-Drive Failure Warnings. IEEE Transactions on Reliability 51(3), 350-357. — **읽지 않았다.** 원문 참고 문헌 11.
 - Hamerly, G. & Elkan, C. (2001). Bayesian Approaches to Failure Prediction for Disk Drives. ICML. — **읽지 않았다.** 원문 참고 문헌 10.
 - Schroeder, B. & Gibson, G. A. (2007). Disk Failures in the Real World: What Does an MTTF of 1,000,000 Hours Mean to You? FAST. — **읽지 않았다.** 원문 참고 문헌 16.
