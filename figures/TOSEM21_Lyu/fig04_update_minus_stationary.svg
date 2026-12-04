@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="12">
+<rect width="920" height="470" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold">주기 갱신 모형의 AUC 에서 정지 모형의 AUC 를 빼면 (그림 16)</text>
+<text x="20" y="46" fill="#555">내 셈 11. 0 아래면 갱신한 모형이 정지 모형보다 낮다. 원문 RQ4 요약은 「주기적으로 갱신한 모형이 정지 모형을 앞선다」 고 적는다</text>
+<text x="20" y="64" fill="#555">Backblaze SVM 은 갱신 11 설정 가운데 9 개가 정지 모형 이하, RGF 는 4 개가 아래다</text>
+<text x="80" y="88" font-weight="bold">Google</text>
+<line x1="80" y1="400.0" x2="440" y2="400.0" stroke="#ececec"/>
+<text x="74" y="404.0" text-anchor="end" font-size="11" fill="#555">-0.01</text>
+<line x1="80" y1="333.3" x2="440" y2="333.3" stroke="#888"/>
+<text x="74" y="337.3" text-anchor="end" font-size="11" fill="#555">+0.00</text>
+<line x1="80" y1="266.7" x2="440" y2="266.7" stroke="#ececec"/>
+<text x="74" y="270.7" text-anchor="end" font-size="11" fill="#555">+0.01</text>
+<line x1="80" y1="200.0" x2="440" y2="200.0" stroke="#ececec"/>
+<text x="74" y="204.0" text-anchor="end" font-size="11" fill="#555">+0.02</text>
+<line x1="80" y1="133.3" x2="440" y2="133.3" stroke="#ececec"/>
+<text x="74" y="137.3" text-anchor="end" font-size="11" fill="#555">+0.03</text>
+<text x="80.0" y="416" text-anchor="middle" font-size="11" fill="#555">2</text>
+<text x="145.5" y="416" text-anchor="middle" font-size="11" fill="#555">6</text>
+<text x="210.9" y="416" text-anchor="middle" font-size="11" fill="#555">10</text>
+<text x="276.4" y="416" text-anchor="middle" font-size="11" fill="#555">14</text>
+<text x="341.8" y="416" text-anchor="middle" font-size="11" fill="#555">18</text>
+<text x="407.3" y="416" text-anchor="middle" font-size="11" fill="#555">22</text>
+<polyline points="80.0,333.3 112.7,310.7 145.5,277.3 178.2,288.0 210.9,269.3 243.6,248.0 276.4,248.7 309.1,260.7 341.8,239.3 374.5,235.3 407.3,237.3 440.0,227.3" fill="none" stroke="#00b894" stroke-width="2"/>
+<circle cx="80.0" cy="333.3" r="2.5" fill="#00b894"/>
+<circle cx="112.7" cy="310.7" r="2.5" fill="#00b894"/>
+<circle cx="145.5" cy="277.3" r="2.5" fill="#00b894"/>
+<circle cx="178.2" cy="288.0" r="2.5" fill="#00b894"/>
+<circle cx="210.9" cy="269.3" r="2.5" fill="#00b894"/>
+<circle cx="243.6" cy="248.0" r="2.5" fill="#00b894"/>
+<circle cx="276.4" cy="248.7" r="2.5" fill="#00b894"/>
+<circle cx="309.1" cy="260.7" r="2.5" fill="#00b894"/>
+<circle cx="341.8" cy="239.3" r="2.5" fill="#00b894"/>
+<circle cx="374.5" cy="235.3" r="2.5" fill="#00b894"/>
+<circle cx="407.3" cy="237.3" r="2.5" fill="#00b894"/>
+<circle cx="440.0" cy="227.3" r="2.5" fill="#00b894"/>
+<polyline points="80.0,333.3 112.7,286.0 145.5,237.3 178.2,239.3 210.9,232.7 243.6,214.7 276.4,207.3 309.1,210.7 341.8,183.3 374.5,182.0 407.3,187.3 440.0,168.7" fill="none" stroke="#1f3a93" stroke-width="2"/>
+<circle cx="80.0" cy="333.3" r="2.5" fill="#1f3a93"/>
+<circle cx="112.7" cy="286.0" r="2.5" fill="#1f3a93"/>
+<circle cx="145.5" cy="237.3" r="2.5" fill="#1f3a93"/>
+<circle cx="178.2" cy="239.3" r="2.5" fill="#1f3a93"/>
+<circle cx="210.9" cy="232.7" r="2.5" fill="#1f3a93"/>
+<circle cx="243.6" cy="214.7" r="2.5" fill="#1f3a93"/>
+<circle cx="276.4" cy="207.3" r="2.5" fill="#1f3a93"/>
+<circle cx="309.1" cy="210.7" r="2.5" fill="#1f3a93"/>
+<circle cx="341.8" cy="183.3" r="2.5" fill="#1f3a93"/>
+<circle cx="374.5" cy="182.0" r="2.5" fill="#1f3a93"/>
+<circle cx="407.3" cy="187.3" r="2.5" fill="#1f3a93"/>
+<circle cx="440.0" cy="168.7" r="2.5" fill="#1f3a93"/>
+<polyline points="80.0,333.3 112.7,262.7 145.5,182.7 178.2,234.7 210.9,201.3 243.6,130.7 276.4,113.3 309.1,174.7 341.8,149.3 374.5,104.0 407.3,180.0 440.0,112.7" fill="none" stroke="#d62d2d" stroke-width="2"/>
+<circle cx="80.0" cy="333.3" r="2.5" fill="#d62d2d"/>
+<circle cx="112.7" cy="262.7" r="2.5" fill="#d62d2d"/>
+<circle cx="145.5" cy="182.7" r="2.5" fill="#d62d2d"/>
+<circle cx="178.2" cy="234.7" r="2.5" fill="#d62d2d"/>
+<circle cx="210.9" cy="201.3" r="2.5" fill="#d62d2d"/>
+<circle cx="243.6" cy="130.7" r="2.5" fill="#d62d2d"/>
+<circle cx="276.4" cy="113.3" r="2.5" fill="#d62d2d"/>
+<circle cx="309.1" cy="174.7" r="2.5" fill="#d62d2d"/>
+<circle cx="341.8" cy="149.3" r="2.5" fill="#d62d2d"/>
+<circle cx="374.5" cy="104.0" r="2.5" fill="#d62d2d"/>
+<circle cx="407.3" cy="180.0" r="2.5" fill="#d62d2d"/>
+<circle cx="440.0" cy="112.7" r="2.5" fill="#d62d2d"/>
+<polyline points="80.0,333.3 112.7,324.7 145.5,293.3 178.2,302.0 210.9,286.0 243.6,277.3 276.4,280.7 309.1,276.0 341.8,266.7 374.5,264.0 407.3,265.3 440.0,262.7" fill="none" stroke="#f2a600" stroke-width="2"/>
+<circle cx="80.0" cy="333.3" r="2.5" fill="#f2a600"/>
+<circle cx="112.7" cy="324.7" r="2.5" fill="#f2a600"/>
+<circle cx="145.5" cy="293.3" r="2.5" fill="#f2a600"/>
+<circle cx="178.2" cy="302.0" r="2.5" fill="#f2a600"/>
+<circle cx="210.9" cy="286.0" r="2.5" fill="#f2a600"/>
+<circle cx="243.6" cy="277.3" r="2.5" fill="#f2a600"/>
+<circle cx="276.4" cy="280.7" r="2.5" fill="#f2a600"/>
+<circle cx="309.1" cy="276.0" r="2.5" fill="#f2a600"/>
+<circle cx="341.8" cy="266.7" r="2.5" fill="#f2a600"/>
+<circle cx="374.5" cy="264.0" r="2.5" fill="#f2a600"/>
+<circle cx="407.3" cy="265.3" r="2.5" fill="#f2a600"/>
+<circle cx="440.0" cy="262.7" r="2.5" fill="#f2a600"/>
+<polyline points="80.0,333.3 112.7,359.3 145.5,368.7 178.2,306.7 210.9,278.7 243.6,285.3 276.4,261.3 309.1,250.0 341.8,270.7 374.5,246.7 407.3,241.3 440.0,238.0" fill="none" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="80.0" cy="333.3" r="2.5" fill="#8e44ad"/>
+<circle cx="112.7" cy="359.3" r="2.5" fill="#8e44ad"/>
+<circle cx="145.5" cy="368.7" r="2.5" fill="#8e44ad"/>
+<circle cx="178.2" cy="306.7" r="2.5" fill="#8e44ad"/>
+<circle cx="210.9" cy="278.7" r="2.5" fill="#8e44ad"/>
+<circle cx="243.6" cy="285.3" r="2.5" fill="#8e44ad"/>
+<circle cx="276.4" cy="261.3" r="2.5" fill="#8e44ad"/>
+<circle cx="309.1" cy="250.0" r="2.5" fill="#8e44ad"/>
+<circle cx="341.8" cy="270.7" r="2.5" fill="#8e44ad"/>
+<circle cx="374.5" cy="246.7" r="2.5" fill="#8e44ad"/>
+<circle cx="407.3" cy="241.3" r="2.5" fill="#8e44ad"/>
+<circle cx="440.0" cy="238.0" r="2.5" fill="#8e44ad"/>
+<text x="260" y="434" text-anchor="middle" fill="#555">기간 수 N (2 = 정지 모형)</text>
+<text x="510" y="88" font-weight="bold">Backblaze</text>
+<line x1="510" y1="400.0" x2="870" y2="400.0" stroke="#ececec"/>
+<text x="504" y="404.0" text-anchor="end" font-size="11" fill="#555">-0.01</text>
+<line x1="510" y1="333.3" x2="870" y2="333.3" stroke="#888"/>
+<text x="504" y="337.3" text-anchor="end" font-size="11" fill="#555">+0.00</text>
+<line x1="510" y1="266.7" x2="870" y2="266.7" stroke="#ececec"/>
+<text x="504" y="270.7" text-anchor="end" font-size="11" fill="#555">+0.01</text>
+<line x1="510" y1="200.0" x2="870" y2="200.0" stroke="#ececec"/>
+<text x="504" y="204.0" text-anchor="end" font-size="11" fill="#555">+0.02</text>
+<line x1="510" y1="133.3" x2="870" y2="133.3" stroke="#ececec"/>
+<text x="504" y="137.3" text-anchor="end" font-size="11" fill="#555">+0.03</text>
+<text x="510.0" y="416" text-anchor="middle" font-size="11" fill="#555">2</text>
+<text x="575.5" y="416" text-anchor="middle" font-size="11" fill="#555">6</text>
+<text x="640.9" y="416" text-anchor="middle" font-size="11" fill="#555">10</text>
+<text x="706.4" y="416" text-anchor="middle" font-size="11" fill="#555">14</text>
+<text x="771.8" y="416" text-anchor="middle" font-size="11" fill="#555">18</text>
+<text x="837.3" y="416" text-anchor="middle" font-size="11" fill="#555">22</text>
+<polyline points="510.0,333.3 542.7,294.7 575.5,258.0 608.2,266.0 640.9,232.0 673.6,244.7 706.4,226.0 739.1,232.0 771.8,204.0 804.5,189.3 837.3,178.7 870.0,207.3" fill="none" stroke="#00b894" stroke-width="2"/>
+<circle cx="510.0" cy="333.3" r="2.5" fill="#00b894"/>
+<circle cx="542.7" cy="294.7" r="2.5" fill="#00b894"/>
+<circle cx="575.5" cy="258.0" r="2.5" fill="#00b894"/>
+<circle cx="608.2" cy="266.0" r="2.5" fill="#00b894"/>
+<circle cx="640.9" cy="232.0" r="2.5" fill="#00b894"/>
+<circle cx="673.6" cy="244.7" r="2.5" fill="#00b894"/>
+<circle cx="706.4" cy="226.0" r="2.5" fill="#00b894"/>
+<circle cx="739.1" cy="232.0" r="2.5" fill="#00b894"/>
+<circle cx="771.8" cy="204.0" r="2.5" fill="#00b894"/>
+<circle cx="804.5" cy="189.3" r="2.5" fill="#00b894"/>
+<circle cx="837.3" cy="178.7" r="2.5" fill="#00b894"/>
+<circle cx="870.0" cy="207.3" r="2.5" fill="#00b894"/>
+<polyline points="510.0,333.3 542.7,312.0 575.5,315.3 608.2,308.7 640.9,294.0 673.6,289.3 706.4,290.0 739.1,286.0 771.8,277.3 804.5,254.7 837.3,262.7 870.0,264.7" fill="none" stroke="#1f3a93" stroke-width="2"/>
+<circle cx="510.0" cy="333.3" r="2.5" fill="#1f3a93"/>
+<circle cx="542.7" cy="312.0" r="2.5" fill="#1f3a93"/>
+<circle cx="575.5" cy="315.3" r="2.5" fill="#1f3a93"/>
+<circle cx="608.2" cy="308.7" r="2.5" fill="#1f3a93"/>
+<circle cx="640.9" cy="294.0" r="2.5" fill="#1f3a93"/>
+<circle cx="673.6" cy="289.3" r="2.5" fill="#1f3a93"/>
+<circle cx="706.4" cy="290.0" r="2.5" fill="#1f3a93"/>
+<circle cx="739.1" cy="286.0" r="2.5" fill="#1f3a93"/>
+<circle cx="771.8" cy="277.3" r="2.5" fill="#1f3a93"/>
+<circle cx="804.5" cy="254.7" r="2.5" fill="#1f3a93"/>
+<circle cx="837.3" cy="262.7" r="2.5" fill="#1f3a93"/>
+<circle cx="870.0" cy="264.7" r="2.5" fill="#1f3a93"/>
+<polyline points="510.0,333.3 542.7,262.7 575.5,230.0 608.2,201.3 640.9,178.7 673.6,191.3 706.4,175.3 739.1,150.7 771.8,131.3 804.5,145.3 837.3,126.7 870.0,110.7" fill="none" stroke="#d62d2d" stroke-width="2"/>
+<circle cx="510.0" cy="333.3" r="2.5" fill="#d62d2d"/>
+<circle cx="542.7" cy="262.7" r="2.5" fill="#d62d2d"/>
+<circle cx="575.5" cy="230.0" r="2.5" fill="#d62d2d"/>
+<circle cx="608.2" cy="201.3" r="2.5" fill="#d62d2d"/>
+<circle cx="640.9" cy="178.7" r="2.5" fill="#d62d2d"/>
+<circle cx="673.6" cy="191.3" r="2.5" fill="#d62d2d"/>
+<circle cx="706.4" cy="175.3" r="2.5" fill="#d62d2d"/>
+<circle cx="739.1" cy="150.7" r="2.5" fill="#d62d2d"/>
+<circle cx="771.8" cy="131.3" r="2.5" fill="#d62d2d"/>
+<circle cx="804.5" cy="145.3" r="2.5" fill="#d62d2d"/>
+<circle cx="837.3" cy="126.7" r="2.5" fill="#d62d2d"/>
+<circle cx="870.0" cy="110.7" r="2.5" fill="#d62d2d"/>
+<polyline points="510.0,333.3 542.7,351.3 575.5,331.3 608.2,364.0 640.9,328.7 673.6,344.7 706.4,324.7 739.1,344.0 771.8,325.3 804.5,320.7 837.3,300.7 870.0,321.3" fill="none" stroke="#f2a600" stroke-width="2"/>
+<circle cx="510.0" cy="333.3" r="2.5" fill="#f2a600"/>
+<circle cx="542.7" cy="351.3" r="2.5" fill="#f2a600"/>
+<circle cx="575.5" cy="331.3" r="2.5" fill="#f2a600"/>
+<circle cx="608.2" cy="364.0" r="2.5" fill="#f2a600"/>
+<circle cx="640.9" cy="328.7" r="2.5" fill="#f2a600"/>
+<circle cx="673.6" cy="344.7" r="2.5" fill="#f2a600"/>
+<circle cx="706.4" cy="324.7" r="2.5" fill="#f2a600"/>
+<circle cx="739.1" cy="344.0" r="2.5" fill="#f2a600"/>
+<circle cx="771.8" cy="325.3" r="2.5" fill="#f2a600"/>
+<circle cx="804.5" cy="320.7" r="2.5" fill="#f2a600"/>
+<circle cx="837.3" cy="300.7" r="2.5" fill="#f2a600"/>
+<circle cx="870.0" cy="321.3" r="2.5" fill="#f2a600"/>
+<polyline points="510.0,333.3 542.7,340.7 575.5,360.0 608.2,306.0 640.9,352.7 673.6,324.7 706.4,362.0 739.1,342.0 771.8,364.0 804.5,354.0 837.3,357.3 870.0,356.0" fill="none" stroke="#8e44ad" stroke-width="2"/>
+<circle cx="510.0" cy="333.3" r="2.5" fill="#8e44ad"/>
+<circle cx="542.7" cy="340.7" r="2.5" fill="#8e44ad"/>
+<circle cx="575.5" cy="360.0" r="2.5" fill="#8e44ad"/>
+<circle cx="608.2" cy="306.0" r="2.5" fill="#8e44ad"/>
+<circle cx="640.9" cy="352.7" r="2.5" fill="#8e44ad"/>
+<circle cx="673.6" cy="324.7" r="2.5" fill="#8e44ad"/>
+<circle cx="706.4" cy="362.0" r="2.5" fill="#8e44ad"/>
+<circle cx="739.1" cy="342.0" r="2.5" fill="#8e44ad"/>
+<circle cx="771.8" cy="364.0" r="2.5" fill="#8e44ad"/>
+<circle cx="804.5" cy="354.0" r="2.5" fill="#8e44ad"/>
+<circle cx="837.3" cy="357.3" r="2.5" fill="#8e44ad"/>
+<circle cx="870.0" cy="356.0" r="2.5" fill="#8e44ad"/>
+<text x="690" y="434" text-anchor="middle" fill="#555">기간 수 N (2 = 정지 모형)</text>
+<line x1="294" y1="456" x2="306" y2="456" stroke="#00b894" stroke-width="3"/><text x="310" y="460">RF</text>
+<line x1="364" y1="456" x2="376" y2="456" stroke="#1f3a93" stroke-width="3"/><text x="380" y="460">NN</text>
+<line x1="434" y1="456" x2="446" y2="456" stroke="#d62d2d" stroke-width="3"/><text x="450" y="460">CART</text>
+<line x1="504" y1="456" x2="516" y2="456" stroke="#f2a600" stroke-width="3"/><text x="520" y="460">RGF</text>
+<line x1="574" y1="456" x2="586" y2="456" stroke="#8e44ad" stroke-width="3"/><text x="590" y="460">SVM</text>
+</svg>
