@@ -502,6 +502,8 @@ RQ2 의 하이퍼파라미터 단락은 「Google CART T70 의 AUC · F1 · MCC 
 
 **큰 틀 「디스크 고장 예측」 은 이 편으로 끝났다.** 다섯 칸(Pinheiro → Botezatu → Xu → Lu, 덧 Lyu)을 다 읽었다. 다음 큰 틀은 정하지 않았고, 정하기 전에 묻는다.
 
+> 2026-12-06: 다음 큰 틀을 「트리 앙상블」(Breiman 랜덤 포레스트 → Friedman 그래디언트 부스팅 → XGBoost → LightGBM, 덧 Grinsztajn 외)로 정하고 같은 날 첫 칸 Breiman(Machine Learning 2001)을 읽었다(노트 `ML01_RandomForest_...`). 이 편의 다섯 모형 가운데 RF 의 원 출처다. 그 노트 12절이 이 편의 무작위 분할 낙관을 OOB 추정과 잇는다: OOB 는 붓스트랩 안에서 되풀이하는 무작위 분할이라, 시간 순서 자료에서는 OOB 를 설정 고르기에만 쓴다.
+
 큰 틀의 칸이 아니라 「나중에 볼 세부」 로 둘 것:
 
 - Mahdisoltani · Stefanovici · Schroeder(USENIX ATC 2017), 「Proactive Error Prediction to Improve Storage System Reliability」 — 이 편 Backblaze 설정(섹터 오류 라벨 · 한 주 창 · 1 : 10 · NN 은닉 100)의 출처이고, 이 편 표 1 의 무작위 75 / 25 편(원문 참고 문헌 57). 이미 「나중에 볼 세부」 에 있다(Xu 노트에서 2026-12-02 에 골랐다).
