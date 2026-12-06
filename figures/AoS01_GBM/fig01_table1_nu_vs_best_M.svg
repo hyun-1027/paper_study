@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="Malgun Gothic, sans-serif" font-size="12">
+<rect width="640" height="420" fill="white"/>
+<text x="70" y="22" font-size="14">표 1: 수축 ν 마다 가장 좋은 반복 수 M (로그 축, 원문 표 1 의 숫자)</text>
+<line x1="70" y1="360" x2="470" y2="360" stroke="black"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="black"/>
+<line x1="107.6" y1="360" x2="107.6" y2="365" stroke="black"/><text x="107.6" y="380" text-anchor="middle">0.03</text>
+<line x1="171.8" y1="360" x2="171.8" y2="365" stroke="black"/><text x="171.8" y="380" text-anchor="middle">0.06</text>
+<line x1="239.8" y1="360" x2="239.8" y2="365" stroke="black"/><text x="239.8" y="380" text-anchor="middle">0.125</text>
+<line x1="304.0" y1="360" x2="304.0" y2="365" stroke="black"/><text x="304.0" y="380" text-anchor="middle">0.25</text>
+<line x1="368.2" y1="360" x2="368.2" y2="365" stroke="black"/><text x="368.2" y="380" text-anchor="middle">0.5</text>
+<line x1="432.4" y1="360" x2="432.4" y2="365" stroke="black"/><text x="432.4" y="380" text-anchor="middle">1.0</text>
+<line x1="65" y1="360.0" x2="70" y2="360.0" stroke="black"/><text x="62" y="364.0" text-anchor="end">10</text>
+<line x1="65" y1="289.8" x2="70" y2="289.8" stroke="black"/><text x="62" y="293.8" text-anchor="end">30</text>
+<line x1="65" y1="212.9" x2="70" y2="212.9" stroke="black"/><text x="62" y="216.9" text-anchor="end">100</text>
+<line x1="65" y1="142.8" x2="70" y2="142.8" stroke="black"/><text x="62" y="146.8" text-anchor="end">300</text>
+<line x1="65" y1="65.9" x2="70" y2="65.9" stroke="black"/><text x="62" y="69.9" text-anchor="end">1000</text>
+<line x1="70.0" y1="84.3" x2="470.0" y2="360.0" stroke="#999" stroke-dasharray="4 4"/><text x="436.4" y="330.1" fill="#777">ν·M = 15</text>
+<line x1="70.0" y1="40.0" x2="470.0" y2="315.7" stroke="#999" stroke-dasharray="4 4"/><text x="436.4" y="285.8" fill="#777">ν·M = 30</text>
+<line x1="70" y1="65.9" x2="470" y2="65.9" stroke="#bbb"/><text x="466" y="60.9" text-anchor="end" fill="#777">M = 1000 (실험 끝)</text>
+<polyline fill="none" stroke="#1f4e79" stroke-width="2" points="107.6,75.9 171.8,137.5 239.8,188.8 304.0,229.6 368.2,266.8 432.4,334.1"/>
+<circle cx="107.6" cy="75.9" r="3.5" fill="#1f4e79"/>
+<circle cx="171.8" cy="137.5" r="3.5" fill="#1f4e79"/>
+<circle cx="239.8" cy="188.8" r="3.5" fill="#1f4e79"/>
+<circle cx="304.0" cy="229.6" r="3.5" fill="#1f4e79"/>
+<circle cx="368.2" cy="266.8" r="3.5" fill="#1f4e79"/>
+<circle cx="432.4" cy="334.1" r="3.5" fill="#1f4e79"/>
+<rect x="485" y="60" width="14" height="4" fill="#1f4e79"/><text x="505" y="66">LS 절댓값 오차</text>
+<polyline fill="none" stroke="#c55a11" stroke-width="2" points="107.6,70.1 171.8,109.0 239.8,141.3 304.0,224.1 368.2,319.0 432.4,319.0"/>
+<circle cx="107.6" cy="70.1" r="3.5" fill="#c55a11"/>
+<circle cx="171.8" cy="109.0" r="3.5" fill="#c55a11"/>
+<circle cx="239.8" cy="141.3" r="3.5" fill="#c55a11"/>
+<circle cx="304.0" cy="224.1" r="3.5" fill="#c55a11"/>
+<circle cx="368.2" cy="319.0" r="3.5" fill="#c55a11"/>
+<circle cx="432.4" cy="319.0" r="3.5" fill="#c55a11"/>
+<rect x="485" y="82" width="14" height="4" fill="#c55a11"/><text x="505" y="88">LAD 절댓값 오차</text>
+<polyline fill="none" stroke="#548235" stroke-width="2" points="107.6,65.9 171.8,65.9 239.8,101.8 304.0,140.7 368.2,227.2 432.4,315.7"/>
+<circle cx="107.6" cy="65.9" r="3.5" fill="#548235"/>
+<circle cx="171.8" cy="65.9" r="3.5" fill="#548235"/>
+<circle cx="239.8" cy="101.8" r="3.5" fill="#548235"/>
+<circle cx="304.0" cy="140.7" r="3.5" fill="#548235"/>
+<circle cx="368.2" cy="227.2" r="3.5" fill="#548235"/>
+<circle cx="432.4" cy="315.7" r="3.5" fill="#548235"/>
+<rect x="485" y="104" width="14" height="4" fill="#548235"/><text x="505" y="110">L2 −2 로그 우도</text>
+<polyline fill="none" stroke="#7f6000" stroke-width="2" points="107.6,67.3 171.8,66.3 239.8,100.7 304.0,68.0 368.2,129.2 432.4,118.9"/>
+<circle cx="107.6" cy="67.3" r="3.5" fill="#7f6000"/>
+<circle cx="171.8" cy="66.3" r="3.5" fill="#7f6000"/>
+<circle cx="239.8" cy="100.7" r="3.5" fill="#7f6000"/>
+<circle cx="304.0" cy="68.0" r="3.5" fill="#7f6000"/>
+<circle cx="368.2" cy="129.2" r="3.5" fill="#7f6000"/>
+<circle cx="432.4" cy="118.9" r="3.5" fill="#7f6000"/>
+<rect x="485" y="126" width="14" height="4" fill="#7f6000"/><text x="505" y="132">L2 오분류율</text>
+<text x="270" y="408" text-anchor="middle">수축 ν</text>
+<text x="18" y="200" transform="rotate(-90 18 200)" text-anchor="middle">가장 좋은 M</text>
+</svg>
