@@ -456,6 +456,8 @@ $n_l = \lfloor 1.5 + r \rfloor$, $r \sim$ 지수(평균 2) 에서 $P(n_l \ge k) 
 
 **큰 틀 「트리 앙상블」 의 셋째 칸 Chen · Guestrin, 「XGBoost: A Scalable Tree Boosting System」, KDD 2016.** 이 편의 틀(유사 응답에 나무를 맞추고 마디마다 다시 맞춤)에 손실의 2 차 근사와 나무 복잡도 벌점을 더한다. 이 편 4.5 · 4.6절의 뉴턴 한 걸음이 손실마다 따로 유도한 것이라, 그 편이 이를 하나의 식으로 묶는지 본다.
 
+> 2026-12-07: Chen · Guestrin XGBoost(KDD 2016)를 읽었다(노트 `KDD16_XGBoost_...`). 이 절의 물음 「4.5 · 4.6 절의 뉴턴 한 걸음을 하나의 식으로 묶는가」 의 답은 반쪽이다. 잎 갱신은 묶는다 — 그 편의 식 (5) $`-G/(H+\lambda)`$ 에 λ = 0 을 넣으면 이 노트 셈 1 의 표본 다섯에서 알고리즘 5 와 같은 0.143521 이 나온다(로그 오즈 눈금을 절반으로). 2 차 도함수가 0 인 손실(LAD, 문턱 밖의 Huber)은 묶지 못한다 — 식 (5) 가 $-\sum g / \lambda$ 가 되어, 이 노트 4 절 ③ 의 가운데 값 갱신이 나오지 않는다. 가름 기준은 4 절 ⑥ 에서 가른 LK(무게 없는 최소 제곱)와 LogitBoost(무게 $h$) 가운데 LogitBoost 쪽이고, 분모의 λ 가 LogitBoost 의 「$`p(1-p)`$ 가 0 에 가까우면 불안정」 을 막는다. 4.5.1 절의 영향 다듬기 무게 $\lvert\tilde y\rvert(2 - \lvert\tilde y\rvert)$ 는 그 편의 $h$ 의 4 배이고, 그 편은 이 무게로 관찰을 빼지 않고 분위 후보 자리를 정한다. 그 편은 수축의 출처를 이 편이 아니라 2002 년 편으로 들고, ν 를 바꾼 실험이 없어 14 절의 「수축은 왜 듣나」 에 답하지 않는다.
+
 큰 틀의 칸이 아니라 「나중에 볼 세부」 로 둘 것:
 
 - Friedman · Hastie · Tibshirani(Annals of Statistics 2000), 「Additive Logistic Regression: A Statistical View of Boosting」 — 원문이 FHT00 으로 줄여 부르는 편. LogitBoost · 영향 다듬기의 「관찰 90 \~ 95% 삭제」 · 수치 불안정(352 쪽)의 출처.

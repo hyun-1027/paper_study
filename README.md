@@ -4,7 +4,7 @@
 
 ## 한눈에 (2026-12-07)
 
-- **노트 56편.** 편마다 한 줄 요약과 읽은 까닭은 [`INDEX.md`](INDEX.md) 에 있다.
+- **노트 57편.** 편마다 한 줄 요약과 읽은 까닭은 [`INDEX.md`](INDEX.md) 에 있다.
 
   | 묶음 | 편 수 | 흐름 |
   |---|---|---|
@@ -15,7 +15,7 @@
   | 분할 · 검출 | 4 | U-Net → Faster R-CNN → Mask R-CNN → YOLO |
   | 시계열 이상 탐지 | 5 | 칼만 필터 → Telemanom → OmniAnomaly → Anomaly Transformer, 덧 Wu · Keogh(벤치마크 비판) |
   | 디스크 고장 예측 | 5 | Pinheiro 외(Google, FAST 2007) → Botezatu 외(Backblaze, KDD 2016) → Xu 외(Azure, USENIX ATC 2018) → Lu 외(전자상거래 데이터센터, FAST 2020), 덧 Lyu 외(평가 분할, ACM TOSEM 2021) |
-  | 트리 앙상블 (읽는 중) | 2 | Breiman 랜덤 포레스트(Machine Learning 2001) → Friedman 그래디언트 부스팅(Annals of Statistics 2001). 다음 칸은 Chen · Guestrin XGBoost(KDD 2016) |
+  | 트리 앙상블 (읽는 중) | 3 | Breiman 랜덤 포레스트(Machine Learning 2001) → Friedman 그래디언트 부스팅(Annals of Statistics 2001) → Chen · Guestrin XGBoost(KDD 2016). 다음 칸은 Ke 외 LightGBM(NeurIPS 2017) |
   | 그 밖 | 3 | 퍼셉트론 · LeNet · GAN 개관판(CACM 2020) |
 
   이상 탐지 데이터셋·기준선 논문 다섯 편(MVTec AD · Uninformed Students · PaDiM · VisA · Real-IAD)의 노트는 [`beyond-mvtec`](https://github.com/chlee1027/beyond-mvtec) 저장소 `papers/notes/` 에 있고, `INDEX.md` 에는 줄과 링크만 둔다.
