@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="0 0 620 420" font-family="Malgun Gothic, sans-serif" font-size="12">
+<rect width="620" height="420" fill="white"/>
+<text x="80" y="22" font-size="14">그림 13: Criteo 1.7B, 기계 수 대 반복 한 번 시간 (로그 2 축)</text>
+<text x="80" y="40" fill="#555">점선: 4 대 값에서 기계 수에 반비례하는 「선형」 기준. 읽은 기울기 1.149</text>
+<line x1="80" y1="360" x2="580" y2="360" stroke="black"/>
+<line x1="80" y1="50" x2="80" y2="360" stroke="black"/>
+<line x1="80.0" y1="360" x2="80.0" y2="365" stroke="black"/><text x="80.0" y="380" text-anchor="middle">4</text>
+<line x1="246.7" y1="360" x2="246.7" y2="365" stroke="black"/><text x="246.7" y="380" text-anchor="middle">8</text>
+<line x1="413.3" y1="360" x2="413.3" y2="365" stroke="black"/><text x="413.3" y="380" text-anchor="middle">16</text>
+<line x1="580.0" y1="360" x2="580.0" y2="365" stroke="black"/><text x="580.0" y="380" text-anchor="middle">32</text>
+<line x1="75" y1="360.0" x2="80" y2="360.0" stroke="black"/><text x="72" y="364.0" text-anchor="end">128</text>
+<line x1="75" y1="282.5" x2="80" y2="282.5" stroke="black"/><text x="72" y="286.5" text-anchor="end">256</text>
+<line x1="75" y1="205.0" x2="80" y2="205.0" stroke="black"/><text x="72" y="209.0" text-anchor="end">512</text>
+<line x1="75" y1="127.5" x2="80" y2="127.5" stroke="black"/><text x="72" y="131.5" text-anchor="end">1024</text>
+<line x1="75" y1="50.0" x2="80" y2="50.0" stroke="black"/><text x="72" y="54.0" text-anchor="end">2048</text>
+<line x1="80.0" y1="71.8" x2="580.0" y2="304.3" stroke="#999" stroke-dasharray="4 4"/><text x="576.0" y="296.3" text-anchor="end" fill="#777">선형이면 211 초</text>
+<polyline fill="none" stroke="#1f4e79" stroke-width="2" points="80.0,71.8 246.7,149.8 413.3,241.5 580.0,339.1"/>
+<circle cx="80.0" cy="71.8" r="3.5" fill="#1f4e79"/><text x="86.0" y="65.8" font-size="10">1685</text>
+<circle cx="246.7" cy="149.8" r="3.5" fill="#1f4e79"/><text x="252.7" y="143.8" font-size="10">839</text>
+<circle cx="413.3" cy="241.5" r="3.5" fill="#1f4e79"/><text x="419.3" y="235.5" font-size="10">369</text>
+<circle cx="580.0" cy="339.1" r="3.5" fill="#1f4e79"/><text x="586.0" y="333.1" font-size="10">154</text>
+<rect x="576.0" y="344.5" width="8" height="8" fill="#c55a11"/><text x="572.0" y="358.5" text-anchor="end" font-size="10" fill="#c55a11">그림 12b 의 32 대 · 1,724M: 155 초</text>
+<text x="330" y="405" text-anchor="middle">기계 수 (m3.2xlarge)</text>
+<text x="18" y="205" transform="rotate(-90 18 205)" text-anchor="middle">반복 한 번 (초)</text>
+</svg>

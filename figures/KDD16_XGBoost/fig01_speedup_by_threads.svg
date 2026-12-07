@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440" font-family="Malgun Gothic, sans-serif" font-size="12">
+<rect width="700" height="440" fill="white"/>
+<text x="70" y="22" font-size="14">원문 그림에서 읽은 「느린 쪽 / 빠른 쪽」 시간 비 (스레드 수마다, 로그 축)</text>
+<text x="70" y="40" fill="#555">점선: 원문 문장의 배수(그림 5 「50 배 넘게」, 그림 7 「두 배」). 값은 벡터 좌표로 읽었다</text>
+<line x1="70" y1="380" x2="470" y2="380" stroke="black"/>
+<line x1="70" y1="50" x2="70" y2="380" stroke="black"/>
+<line x1="70.0" y1="380" x2="70.0" y2="385" stroke="black"/><text x="70.0" y="400" text-anchor="middle">1</text>
+<line x1="170.0" y1="380" x2="170.0" y2="385" stroke="black"/><text x="170.0" y="400" text-anchor="middle">2</text>
+<line x1="270.0" y1="380" x2="270.0" y2="385" stroke="black"/><text x="270.0" y="400" text-anchor="middle">4</text>
+<line x1="370.0" y1="380" x2="370.0" y2="385" stroke="black"/><text x="370.0" y="400" text-anchor="middle">8</text>
+<line x1="470.0" y1="380" x2="470.0" y2="385" stroke="black"/><text x="470.0" y="400" text-anchor="middle">16</text>
+<line x1="65" y1="380.0" x2="70" y2="380.0" stroke="black"/><text x="62" y="384.0" text-anchor="end">1</text>
+<line x1="65" y1="330.3" x2="70" y2="330.3" stroke="black"/><text x="62" y="334.3" text-anchor="end">2</text>
+<line x1="65" y1="264.7" x2="70" y2="264.7" stroke="black"/><text x="62" y="268.7" text-anchor="end">5</text>
+<line x1="65" y1="215.0" x2="70" y2="215.0" stroke="black"/><text x="62" y="219.0" text-anchor="end">10</text>
+<line x1="65" y1="165.3" x2="70" y2="165.3" stroke="black"/><text x="62" y="169.3" text-anchor="end">20</text>
+<line x1="65" y1="99.7" x2="70" y2="99.7" stroke="black"/><text x="62" y="103.7" text-anchor="end">50</text>
+<line x1="65" y1="50.0" x2="70" y2="50.0" stroke="black"/><text x="62" y="54.0" text-anchor="end">100</text>
+<polyline fill="none" stroke="#1f4e79" stroke-width="2" points="70.0,67.7 170.0,78.4 270.0,93.9 370.0,114.4 470.0,140.5"/>
+<circle cx="70.0" cy="67.7" r="3.5" fill="#1f4e79"/>
+<circle cx="170.0" cy="78.4" r="3.5" fill="#1f4e79"/>
+<circle cx="270.0" cy="93.9" r="3.5" fill="#1f4e79"/>
+<circle cx="370.0" cy="114.4" r="3.5" fill="#1f4e79"/>
+<circle cx="470.0" cy="140.5" r="3.5" fill="#1f4e79"/>
+<text x="476.0" y="144.5" font-size="10" fill="#1f4e79">28.3</text><text x="76.0" y="60.7" font-size="10" fill="#1f4e79">78.1</text>
+<line x1="70" y1="99.7" x2="470" y2="99.7" stroke="#1f4e79" stroke-dasharray="4 4"/>
+<rect x="485" y="70" width="14" height="4" fill="#1f4e79"/><text x="505" y="76" font-size="11">그림 5 성긴 입력 (Allstate-10K)</text>
+<polyline fill="none" stroke="#c55a11" stroke-width="2" points="70.0,343.3 170.0,342.0 270.0,342.0 370.0,345.9 470.0,353.4"/>
+<circle cx="70.0" cy="343.3" r="3.5" fill="#c55a11"/>
+<circle cx="170.0" cy="342.0" r="3.5" fill="#c55a11"/>
+<circle cx="270.0" cy="342.0" r="3.5" fill="#c55a11"/>
+<circle cx="370.0" cy="345.9" r="3.5" fill="#c55a11"/>
+<circle cx="470.0" cy="353.4" r="3.5" fill="#c55a11"/>
+<text x="476.0" y="357.4" font-size="10" fill="#c55a11">1.45</text><text x="76.0" y="336.3" font-size="10" fill="#c55a11">1.67</text>
+<line x1="70" y1="330.3" x2="470" y2="330.3" stroke="#c55a11" stroke-dasharray="4 4"/>
+<rect x="485" y="92" width="14" height="4" fill="#c55a11"/><text x="505" y="98" font-size="11">그림 7a 캐시 (Allstate 10M)</text>
+<polyline fill="none" stroke="#548235" stroke-width="2" points="70.0,328.2 170.0,332.9 270.0,327.2 370.0,336.3 470.0,343.3"/>
+<circle cx="70.0" cy="328.2" r="3.5" fill="#548235"/>
+<circle cx="170.0" cy="332.9" r="3.5" fill="#548235"/>
+<circle cx="270.0" cy="327.2" r="3.5" fill="#548235"/>
+<circle cx="370.0" cy="336.3" r="3.5" fill="#548235"/>
+<circle cx="470.0" cy="343.3" r="3.5" fill="#548235"/>
+<text x="476.0" y="347.3" font-size="10" fill="#548235">1.67</text><text x="76.0" y="321.2" font-size="10" fill="#548235">2.06</text>
+<line x1="70" y1="330.3" x2="470" y2="330.3" stroke="#548235" stroke-dasharray="4 4"/>
+<rect x="485" y="114" width="14" height="4" fill="#548235"/><text x="505" y="120" font-size="11">그림 7b 캐시 (Higgs 10M)</text>
+<polyline fill="none" stroke="#7f6000" stroke-width="2" points="70.0,380.7 170.0,375.2 270.0,374.5 370.0,377.2 470.0,377.9"/>
+<circle cx="70.0" cy="380.7" r="3.5" fill="#7f6000"/>
+<circle cx="170.0" cy="375.2" r="3.5" fill="#7f6000"/>
+<circle cx="270.0" cy="374.5" r="3.5" fill="#7f6000"/>
+<circle cx="370.0" cy="377.2" r="3.5" fill="#7f6000"/>
+<circle cx="470.0" cy="377.9" r="3.5" fill="#7f6000"/>
+<text x="476.0" y="381.9" font-size="10" fill="#7f6000">1.03</text><text x="76.0" y="373.7" font-size="10" fill="#7f6000">0.99</text>
+<rect x="485" y="136" width="14" height="4" fill="#7f6000"/><text x="505" y="142" font-size="11">그림 7c = 7d 캐시 (1M)</text>
+<polyline fill="none" stroke="#7030a0" stroke-width="2" points="70.0,308.6 170.0,317.6 270.0,299.4 370.0,311.3 470.0,286.2"/>
+<circle cx="70.0" cy="308.6" r="3.5" fill="#7030a0"/>
+<circle cx="170.0" cy="317.6" r="3.5" fill="#7030a0"/>
+<circle cx="270.0" cy="299.4" r="3.5" fill="#7030a0"/>
+<circle cx="370.0" cy="311.3" r="3.5" fill="#7030a0"/>
+<circle cx="470.0" cy="286.2" r="3.5" fill="#7030a0"/>
+<text x="476.0" y="290.2" font-size="10" fill="#7030a0">3.7</text><text x="76.0" y="301.6" font-size="10" fill="#7030a0">2.71</text>
+<rect x="485" y="158" width="14" height="4" fill="#7030a0"/><text x="505" y="164" font-size="11">그림 10 pGBRT / XGBoost</text>
+<text x="270" y="425" text-anchor="middle">스레드 수</text>
+<text x="18" y="215" transform="rotate(-90 18 215)" text-anchor="middle">시간 비 (배)</text>
+</svg>
