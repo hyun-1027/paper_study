@@ -371,7 +371,7 @@ $$\mathcal{L} = \min_{\theta, \psi} \sum_{x^i \in \mathcal{X}_{train}} \sum_{h,w
 
 **Wide ResNet 노트.** 적응기 FC 2,359,296 개는 WRN50 의 1 \~ 3 단계 24,862,528 개의 9.5% 다. 추론에서 통과하는 망은 백본(3 단계까지) + FC + 판별기다.
 
-**[MVTec AD 노트](https://github.com/chlee1027/beyond-mvtec/blob/main/papers/notes/CVPR19_MVTecAD_Comprehensive_Real_World_Dataset_for_Unsupervised_Anomaly_Detection.md) · [PaDiM 노트](https://github.com/chlee1027/beyond-mvtec/blob/main/papers/notes/ICPRW21_PaDiM_Patch_Distribution_Modeling_Framework_for_Anomaly_Detection_and_Localization.md)(`beyond-mvtec` 저장소).** 7절의 AE-SSIM 대조는 두 원문 PDF 의 표(MVTec AD 표 3, PaDiM 표 III)를 다시 열어 한 것이다. `beyond-mvtec` 의 물음(MVTec AD 에서 매긴 설정 순위가 다른 데이터셋에서도 유지되나)에 이 편은 사례 하나를 보탠다. 단계 · 조각 크기 · σ 를 모두 MVTec AD 시험 집합에서 골랐다.
+**[MVTec AD 노트](https://github.com/hyun-1027/beyond-mvtec/blob/main/papers/notes/CVPR19_MVTecAD_Comprehensive_Real_World_Dataset_for_Unsupervised_Anomaly_Detection.md) · [PaDiM 노트](https://github.com/hyun-1027/beyond-mvtec/blob/main/papers/notes/ICPRW21_PaDiM_Patch_Distribution_Modeling_Framework_for_Anomaly_Detection_and_Localization.md)(`beyond-mvtec` 저장소).** 7절의 AE-SSIM 대조는 두 원문 PDF 의 표(MVTec AD 표 3, PaDiM 표 III)를 다시 열어 한 것이다. `beyond-mvtec` 의 물음(MVTec AD 에서 매긴 설정 순위가 다른 데이터셋에서도 유지되나)에 이 편은 사례 하나를 보탠다. 단계 · 조각 크기 · σ 를 모두 MVTec AD 시험 집합에서 골랐다.
 
 ---
 

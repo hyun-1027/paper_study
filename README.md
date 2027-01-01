@@ -18,7 +18,7 @@
   | 트리 앙상블 (읽는 중) | 4 | Breiman 랜덤 포레스트(Machine Learning 2001) → Friedman 그래디언트 부스팅(Annals of Statistics 2001) → Chen · Guestrin XGBoost(KDD 2016) → Ke 외 LightGBM(NIPS 2017). 다음은 덧 칸 Grinsztajn 외(NeurIPS 2022) |
   | 그 밖 | 3 | 퍼셉트론 · LeNet · GAN 개관판(CACM 2020) |
 
-  이상 탐지 데이터셋·기준선 논문 다섯 편(MVTec AD · Uninformed Students · PaDiM · VisA · Real-IAD)의 노트는 [`beyond-mvtec`](https://github.com/chlee1027/beyond-mvtec) 저장소 `papers/notes/` 에 있고, `INDEX.md` 에는 줄과 링크만 둔다.
+  이상 탐지 데이터셋·기준선 논문 다섯 편(MVTec AD · Uninformed Students · PaDiM · VisA · Real-IAD)의 노트는 [`beyond-mvtec`](https://github.com/hyun-1027/beyond-mvtec) 저장소 `papers/notes/` 에 있고, `INDEX.md` 에는 줄과 링크만 둔다.
 - **노트 한 편의 틀.** 읽은 범위(읽지 않은 절의 수치는 옮기지 않는다) · 용어 정의 · 식 유도 · 표와 그림마다의 실험 분석(바꾼 변인, 고정한 것, 반복 횟수와 흩어짐, 주장의 세기) · 한계와 다음 편. 파라미터 수 세기, 표의 숫자로 다시 계산하기, 그림 눈금 읽기 같은 확인은 노트 안에 계산과 함께 적는다.
 - **재현 실험 다섯.** 퍼셉트론 · 역전파 · DBN · LeNet 은 결과까지 있고, AlexNet 은 질문과 가설만 적었다. 결과 한 줄은 `INDEX.md` 의 「돌려 본 것」에 있다. 2026-11-03 부터 새 실험은 돌리지 않고, 논문이 낸 실험을 표 · 그림마다 분석하는 쪽으로 바꿨다.
 - **원문 판본을 노트마다 밝힌다.** 게재판과 arXiv 판이 다른 논문은 어느 판을 읽었고 어디를 대조했는지 노트 머리 표에 적는다. 예를 들어 EfficientAD 는 부록이 붙은 arXiv v3 을 읽고, 본문의 소수점 수치 172개가 게재판(WACV 2024)과 같은지 하나씩 대조했다.
